@@ -1,10 +1,202 @@
 {
- "updatedAt": 1795910680,
+ "updatedAt": 1795911555,
  "window": "h1",
  "lastRunErrors": [],
- "candidates": 117,
- "cheapPass": 2,
+ "candidates": 116,
+ "cheapPass": 1,
  "tokens": [
+  {
+   "symbol": "KarenBench",
+   "name": "KarenBench.SI",
+   "chain": "solana",
+   "mint": "7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump",
+   "dex": "pumpswap",
+   "pair": "GVBi4WCVHRsR9JENSba41SMktQfQABGS8Et6QrsFpvai",
+   "mcap": 39946,
+   "liq": 16822.42,
+   "vol": 143875.11,
+   "window": "h1",
+   "buys": 1953,
+   "sells": 1454,
+   "ch5m": 2.82,
+   "ch1h": -50.37,
+   "ageH": 1.7,
+   "description": "How much of a Karen is your superintelligence?",
+   "ctoProfile": false,
+   "volLiq": 50.8,
+   "baseScore": 55,
+   "liqPctMc": 42.1,
+   "ch24h": -10.85,
+   "narratives": [],
+   "estFeesSol": null,
+   "priceUsd": 3.994e-05,
+   "socials": [
+    "https://x.com/KarenBenchSI"
+   ],
+   "websites": [
+    "https://karenbench.si/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/gvbi4wcvhrsr9jensba41smktqfqabgs8et6qrsfpvai",
+    "pumpfun": "https://pump.fun/coin/7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump",
+    "fomo": "https://fomo.family/tokens/solana/7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump",
+    "axiom": "https://axiom.trade/t/7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24KarenBench&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=KarenBench"
+   },
+   "top10Pct": 24.46,
+   "clusterPct": 0,
+   "clusterSource": "rugcheck_insiders",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 0,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "4LXAFVZUUTdcqLCmgHq2NZmgLB2arRxp9wuYVa6rnx5C",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/4LXAFVZUUTdcqLCmgHq2NZmgLB2arRxp9wuYVa6rnx5C",
+     "pumpfun": "https://pump.fun/profile/4LXAFVZUUTdcqLCmgHq2NZmgLB2arRxp9wuYVa6rnx5C"
+    },
+    "funder": null,
+    "firstTs": null,
+    "maxTxDay": 1245,
+    "devTxCount": 3000,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": null,
+    "maxSingleHolderPct": 3.8,
+    "freshWallets": 0,
+    "insiderNetworks": []
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.8,
+     3.4,
+     3.4,
+     3.1,
+     2.7
+    ],
+    "top5Pct": 16.4,
+    "count": 2488,
+    "whalePct": 20.9,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 0
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 90,
+    "botN": "9/10",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 20,
+    "freshN": "2/10"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 7533,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 14.16,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.12,
+    "top10": 23.31
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "90% bot-like top holders"
+    ],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.1,
+     "dev": 0.0,
+     "cluster": 14.2
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 45,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "90% bot-like holders (9/10 of top holders)"
+    ],
+    [
+     "red",
+     "volume 50.8x liquidity, possibly inflated"
+    ]
+   ],
+   "chartAth": {
+    "price": 0.0002159176406052146,
+    "mc": 215950,
+    "t": 1795906200,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1795905932,
+    "mc": 158580
+   },
+   "odds": {
+    "n": 363,
+    "x2": 33,
+    "rug": 56
+   },
+   "signalAt": 1795911555
+  },
   {
    "symbol": "NWO",
    "name": "NEW WORLD ORDER",
@@ -39942,220 +40134,77 @@
     "rug": 61
    },
    "signalAt": 1793974587
-  },
+  }
+ ],
+ "journal": [
   {
-   "symbol": "APPLEPAID",
-   "name": "ApplePaid",
+   "mint": "7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump",
+   "symbol": "KarenBench",
    "chain": "solana",
-   "mint": "APgbBfggjo79T7PdVqTQcEbVdQWBCif1kLTwjRwrxc8Z",
-   "dex": "pumpswap",
-   "pair": "AAGJchFovT6tQbh2rsysmzs9xNoehz3bxejEDstUvDU4",
-   "mcap": 158955,
-   "liq": 36263.56,
-   "vol": 243288.19,
-   "window": "h1",
-   "buys": 3993,
-   "sells": 2716,
-   "ch5m": 28.59,
-   "ch1h": 139,
-   "ageH": 1.49,
-   "description": "The first launchpad that sends creator fees to anyone\u2019s Apple Pay, automatically.",
-   "ctoProfile": false,
-   "volLiq": 18.8,
-   "baseScore": 70,
-   "liqPctMc": 22.8,
-   "ch24h": 226,
-   "narratives": [],
-   "estFeesSol": null,
-   "priceUsd": 0.0001642,
-   "socials": [
-    "https://x.com/useApplePaid"
-   ],
-   "websites": [
-    "https://applepaid.fun/"
-   ],
-   "cheapPass": true,
-   "links": {
-    "dexscreener": "https://dexscreener.com/solana/aagjchfovt6tqbh2rsysmzs9xnoehz3bxejedstuvdu4",
-    "pumpfun": "https://pump.fun/coin/APgbBfggjo79T7PdVqTQcEbVdQWBCif1kLTwjRwrxc8Z",
-    "bubblemaps": "https://v2.bubblemaps.io/map?address=APgbBfggjo79T7PdVqTQcEbVdQWBCif1kLTwjRwrxc8Z&chain=solana",
-    "insightx": "https://app.insightx.network/bubblemaps/solana/APgbBfggjo79T7PdVqTQcEbVdQWBCif1kLTwjRwrxc8Z",
-    "fomo": "https://fomo.family/tokens/solana/APgbBfggjo79T7PdVqTQcEbVdQWBCif1kLTwjRwrxc8Z",
-    "axiom": "https://axiom.trade/t/APgbBfggjo79T7PdVqTQcEbVdQWBCif1kLTwjRwrxc8Z?chain=sol",
-    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=APgbBfggjo79T7PdVqTQcEbVdQWBCif1kLTwjRwrxc8Z",
-    "shuriken": "https://t.me/shuriken_trade_bot",
-    "x_search": "https://x.com/search?q=%24APPLEPAID&f=live",
-    "tiktok": "https://www.tiktok.com/search?q=APPLEPAID"
-   },
-   "top10Pct": 19.0,
-   "clusterPct": 1.68,
-   "clusterSource": "rugcheck_insider_networks",
-   "clusters": [],
-   "rugcheck": {
-    "mintAuth": null,
-    "freezeAuth": null,
-    "rugged": false,
-    "score": 1,
-    "transferFeePct": 0,
-    "graphInsiders": 17,
-    "danger": []
-   },
-   "dev": {
-    "wallet": "2qZncc6BVa3jD5wjTsvb2dXf43HEgKUepjtM1WAZBBQh",
-    "holdPct": 0.0,
-    "sold": true,
-    "priorTokens": 0,
-    "priorMigrated": 0,
-    "priorDead": 0,
-    "bestPriorMcap": null,
-    "rugHistory": false,
-    "launchpad": "Pump.Fun",
-    "riskNames": [],
-    "links": {
-     "solscan": "https://solscan.io/account/2qZncc6BVa3jD5wjTsvb2dXf43HEgKUepjtM1WAZBBQh",
-     "pumpfun": "https://pump.fun/profile/2qZncc6BVa3jD5wjTsvb2dXf43HEgKUepjtM1WAZBBQh"
-    },
-    "funder": null,
-    "firstTs": 1793949614,
-    "maxTxDay": 12,
-    "devTxCount": 12,
-    "funderSharedWithTopHolders": false
-   },
+   "t0": 1795911398,
+   "price0": 3.994e-05,
+   "mcap0": 39946,
+   "score": 40,
    "devScore": 0,
-   "devNotes": [],
-   "extras": {
-    "estFeesSol": null,
-    "maxSingleHolderPct": 3.36,
-    "freshWallets": 0,
-    "insiderNetworks": [
-     {
-      "id": "fluffy-pink-serval",
-      "size": 4,
-      "type": "transfer"
-     },
-     {
-      "id": "grumpy-periwinkle-mosquito",
-      "size": 4,
-      "type": "transfer"
-     },
-     {
-      "id": "zany-violet-turtle",
-      "size": 4,
-      "type": "transfer"
-     },
-     {
-      "id": "unruly-flax-slug",
-      "size": 5,
-      "type": "transfer"
-     }
+   "link": "https://dexscreener.com/solana/gvbi4wcvhrsr9jensba41smktqfqabgs8et6qrsfpvai",
+   "maxPrice": 4.094e-05,
+   "samples": [
+    [
+     1795911398,
+     4.094e-05
     ]
+   ],
+   "trend": null,
+   "h1": null,
+   "h24": null,
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 2332,
+    "-1004348482526": 3778
    },
-   "orders": {
-    "dexPaid": true,
-    "ctoOrder": false,
-    "boosts": 0
-   },
-   "cto": false,
-   "holders": {
-    "top5": [
-     3.4,
-     2.7,
-     2.4,
-     2.2,
-     2.1
-    ],
-    "top5Pct": 12.7,
-    "count": 3310,
-    "whalePct": 12.7,
-    "insiderPct": 0,
-    "freshWallets": 0,
-    "clusterPct": 1.68
-   },
-   "behaviour": {
-    "sampled": 10,
-    "source": "rpc",
-    "botPct": 100,
-    "botN": "8/8",
-    "flipperPct": null,
-    "flipperN": "0/0",
-    "freshPct": 12,
-    "freshN": "1/8"
-   },
-   "lp": {
-    "pct": 100,
-    "market": "pump_fun_amm",
-    "src": "rugcheck",
-    "lockedUsd": null,
-    "unlock": null,
-    "lpUsd": 29200,
-    "status": "burned",
-    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
-   },
-   "insightx": {
-    "cluster": 0.0,
-    "sniper": 0.0,
-    "bundler": 0.0,
-    "dev": 0.0,
-    "insider": 0.0,
-    "top10": 15.66
-   },
+   "gmgn": null,
    "safety": {
     "status": "FAIL",
-    "pass": false,
-    "fails": [
-     "100% bot-like top holders"
-    ],
-    "warns": [
-     "17 insider wallets (rugcheck graph)"
-    ],
-    "oks": [
+    "reasons": [
+     "90% bot-like top holders",
      "mint+freeze revoked",
      "LP burned"
     ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.1,
+     "dev": 0.0,
+     "cluster": 14.2
+    },
     "sources": [
      "rugcheck",
      "LP",
      "RPC dev",
      "InsightX"
-    ],
-    "pct": {
-     "sniper": 0.0,
-     "bundler": 0.0,
-     "insider": 0.0,
-     "dev": 0.0,
-     "cluster": 0.0
-    },
-    "scoreAdj": -10
-   },
-   "gmgnScore": -10,
-   "scoreUncapped": 60,
-   "scoreCapped": true,
-   "score": 40,
-   "findings": [
-    [
-     "red",
-     "100% bot-like holders (8/8 of top holders)"
     ]
-   ],
-   "chartAth": {
-    "price": 0.0002586329112186852,
-    "mc": 250371,
-    "t": 1793962800,
-    "src": "chart"
    },
-   "firstScan": {
-    "t": 1793965532,
-    "mc": 98101
+   "athMc": 215950,
+   "athT": 1795906200,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795911398,
+    "pctMax": 100,
+    "liq": 16822.42,
+    "liqMax": 16822.42
    },
-   "odds": {
-    "n": 163,
-    "x2": 28,
-    "rug": 61
-   },
-   "signalAt": 1793967406
-  }
- ],
- "journal": [
+   "last": 4.094e-05,
+   "lastT": 1795911398,
+   "athSrc": "chart",
+   "chartT": 1795911398,
+   "minPrice": 4.094e-05,
+   "lastPct": 2.5,
+   "milestones": {}
+  },
   {
    "mint": "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump",
    "symbol": "NWO",
@@ -40171,6 +40220,10 @@
     [
      1795910503,
      9.677e-05
+    ],
+    [
+     1795911398,
+     8.756e-05
     ]
    ],
    "trend": null,
@@ -40217,12 +40270,12 @@
     "liq": 21507.23,
     "liqMax": 21507.23
    },
-   "last": 9.677e-05,
-   "lastT": 1795910503,
+   "last": 8.756e-05,
+   "lastT": 1795911398,
    "athSrc": "chart",
    "chartT": 1795910503,
-   "minPrice": 9.677e-05,
-   "lastPct": -3.9,
+   "minPrice": 8.756e-05,
+   "lastPct": -13.0,
    "milestones": {}
   },
   {
@@ -40284,6 +40337,10 @@
     [
      1795910503,
      1.688e-06
+    ],
+    [
+     1795911398,
+     1.688e-06
     ]
    ],
    "trend": "fading",
@@ -40328,13 +40385,13 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795909535,
+    "t": 1795911399,
     "pctMax": 100,
     "liq": 1662.4,
     "liqMax": 10777.59
    },
    "last": 1.688e-06,
-   "lastT": 1795910503,
+   "lastT": 1795911398,
    "maxSrc": "chart",
    "athSrc": "chart",
    "chartT": 1795908632,
@@ -40403,10 +40460,10 @@
     "liq": 4186.21,
     "liqMax": 16588.68
    },
-   "last": 3.171e-06,
-   "lastT": 1795910503,
+   "last": 3.101e-06,
+   "lastT": 1795911398,
    "minPrice": 2.908e-06,
-   "lastPct": -94.1,
+   "lastPct": -94.2,
    "milestones": {},
    "maxSrc": "chart",
    "athSrc": "chart",
@@ -40473,8 +40530,8 @@
     "liq": 1953.4,
     "liqMax": 21665.04
    },
-   "last": 1.847e-06,
-   "lastT": 1795910503,
+   "last": 1.842e-06,
+   "lastT": 1795911398,
    "minPrice": 1.785e-06,
    "lastPct": -97.9,
    "milestones": {
@@ -40542,13 +40599,13 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
     "liq": 1869.93,
     "liqMax": 25407.11
    },
    "last": 1.784e-06,
-   "lastT": 1795910503,
+   "lastT": 1795911398,
    "minPrice": 1.784e-06,
    "lastPct": -98.6,
    "milestones": {},
@@ -40617,12 +40674,12 @@
     "liq": 12366.12,
     "liqMax": 22446.47
    },
-   "last": 3.587e-05,
-   "lastT": 1795910503,
+   "last": 2.794e-05,
+   "lastT": 1795911398,
    "athSrc": "chart",
    "chartT": 1795904132,
    "minPrice": 1.296e-05,
-   "lastPct": -28.3,
+   "lastPct": -44.1,
    "milestones": {
     "2": 1795833073
    },
@@ -40838,9 +40895,9 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
-    "liq": 25134.13,
+    "liq": 24297.58,
     "liqMax": 42956.91
    },
    "last": 0.0001141,
@@ -40990,9 +41047,9 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
-    "liq": 5053.75,
+    "liq": 5021.4,
     "liqMax": 33185.99
    },
    "last": 6.525e-06,
@@ -41130,9 +41187,9 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
-    "liq": 1819.5,
+    "liq": 1819.88,
     "liqMax": 24032.75
    },
    "last": 1.784e-06,
@@ -41354,7 +41411,7 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
     "liq": 1628.52,
     "liqMax": 17069.83
@@ -41428,9 +41485,9 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
-    "liq": 5465.82,
+    "liq": 5345.8,
     "liqMax": 36954.68
    },
    "last": 7.641e-06,
@@ -41797,9 +41854,9 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
-    "liq": 8735.7,
+    "liq": 8697.06,
     "liqMax": 62060.36
    },
    "last": 6.126e-05,
@@ -41871,13 +41928,13 @@
    "athMc": 172971,
    "athT": 1795596600,
    "lp": {
-    "status": "burned",
-    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
-    "pct": 100,
+    "status": "unknown",
+    "label": "n/a (rugcheck unavailable)",
+    "pct": null,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
-    "liq": 2665.27,
+    "liq": 2670.63,
     "liqMax": 20023.33
    },
    "last": 3.37e-06,
@@ -42095,9 +42152,9 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
-    "liq": 3457.19,
+    "liq": 3431.89,
     "liqMax": 30142.09
    },
    "last": 5.434e-06,
@@ -42465,9 +42522,9 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
-    "liq": 15369.99,
+    "liq": 16400.37,
     "liqMax": 32309.52
    },
    "last": 0.0001584,
@@ -42985,7 +43042,7 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
     "liq": null,
     "liqMax": 13407.85
@@ -43129,9 +43186,9 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100,
-    "liq": 2141.47,
+    "liq": 2141.09,
     "liqMax": 10834.43
    },
    "last": 2.298e-06,
@@ -43203,9 +43260,9 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100.0,
-    "liq": 4832.21,
+    "liq": 4445.01,
     "liqMax": 32183.68
    },
    "last": 4.268e-05,
@@ -43429,9 +43486,9 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795908635,
+    "t": 1795911399,
     "pctMax": 100.0,
-    "liq": 2811.23,
+    "liq": 2765.35,
     "liqMax": 21485.88
    },
    "last": 2.471e-05,
@@ -59849,7 +59906,7 @@
   }
  ],
  "stats": {
-  "signals": 364,
+  "signals": 365,
   "h1": {
    "n": 363,
    "winRate": 28.7,
@@ -59869,17 +59926,17 @@
  },
  "periodStats": {
   "today": {
-   "signals": 1,
-   "n": 1,
-   "wins": 0,
-   "winRate": 0.0,
-   "totalPnl": -3.9,
-   "avgPnl": -3.9,
-   "best": "NWO -4%",
-   "worst": "NWO -4%",
+   "signals": 2,
+   "n": 2,
+   "wins": 1,
+   "winRate": 50.0,
+   "totalPnl": -10.5,
+   "avgPnl": -5.2,
+   "best": "KarenBench +2%",
+   "worst": "NWO -13%",
    "basis": {
     "24h": 0,
-    "live": 1
+    "live": 2
    },
    "hit2x": 0,
    "hit5x": 0,
@@ -59887,23 +59944,23 @@
     "2": 0,
     "5": 0
    },
-   "tpWins": 0,
-   "tpWinRate": 0.0,
-   "tpTotalPnl": -3.9,
-   "tpAvgPnl": -3.9
+   "tpWins": 1,
+   "tpWinRate": 50.0,
+   "tpTotalPnl": -10.5,
+   "tpAvgPnl": -5.2
   },
   "week": {
-   "signals": 38,
-   "n": 38,
-   "wins": 4,
-   "winRate": 10.5,
-   "totalPnl": -1870.6,
-   "avgPnl": -49.2,
+   "signals": 39,
+   "n": 39,
+   "wins": 5,
+   "winRate": 12.8,
+   "totalPnl": -1893.1,
+   "avgPnl": -48.5,
    "best": "Mogmas +490%",
    "worst": "PRISMEICE -99%",
    "basis": {
     "24h": 32,
-    "live": 6
+    "live": 7
    },
    "hit2x": 9,
    "hit5x": 3,
@@ -59911,23 +59968,23 @@
     "2": 9,
     "5": 3
    },
-   "tpWins": 9,
-   "tpWinRate": 23.7,
-   "tpTotalPnl": -1722.2,
-   "tpAvgPnl": -45.3
+   "tpWins": 10,
+   "tpWinRate": 25.6,
+   "tpTotalPnl": -1736.9,
+   "tpAvgPnl": -44.5
   },
   "month": {
-   "signals": 254,
-   "n": 254,
-   "wins": 21,
-   "winRate": 8.3,
-   "totalPnl": -16098.6,
-   "avgPnl": -63.4,
+   "signals": 255,
+   "n": 255,
+   "wins": 22,
+   "winRate": 8.6,
+   "totalPnl": -16121.1,
+   "avgPnl": -63.2,
    "best": "Mogmas +490%",
    "worst": "Quacky -99%",
    "basis": {
     "24h": 248,
-    "live": 6
+    "live": 7
    },
    "hit2x": 90,
    "hit5x": 23,
@@ -59947,23 +60004,23 @@
     "150": 3,
     "200": 3
    },
-   "tpWins": 92,
-   "tpWinRate": 36.2,
-   "tpTotalPnl": -10342.0,
-   "tpAvgPnl": -40.7
+   "tpWins": 93,
+   "tpWinRate": 36.5,
+   "tpTotalPnl": -10356.7,
+   "tpAvgPnl": -40.6
   },
   "all": {
-   "signals": 364,
-   "n": 364,
-   "wins": 32,
-   "winRate": 8.8,
-   "totalPnl": -23317.9,
-   "avgPnl": -64.1,
+   "signals": 365,
+   "n": 365,
+   "wins": 33,
+   "winRate": 9.0,
+   "totalPnl": -23340.4,
+   "avgPnl": -63.9,
    "best": "Mogmas +490%",
    "worst": "Quacky -99%",
    "basis": {
     "24h": 358,
-    "live": 6
+    "live": 7
    },
    "hit2x": 119,
    "hit5x": 32,
@@ -59983,10 +60040,10 @@
     "150": 3,
     "200": 3
    },
-   "tpWins": 121,
-   "tpWinRate": 33.2,
-   "tpTotalPnl": -16037.6,
-   "tpAvgPnl": -44.1
+   "tpWins": 122,
+   "tpWinRate": 33.4,
+   "tpTotalPnl": -16052.3,
+   "tpAvgPnl": -44.0
   }
  },
  "statsBasis": "24h result where available, else live price; all-time includes archived signals",
@@ -59996,7 +60053,7 @@
    "2026-11.json",
    "2026-10.json"
   ],
-  "tokens": 164,
+  "tokens": 165,
   "journal": 102
  },
  "lastReportSlot": "2026-11-29-AM",
