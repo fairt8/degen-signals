@@ -3,6 +3,203 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "LABS",
+   "name": "Labs",
+   "chain": "solana",
+   "mint": "4FHEBKNYy6BZ1QFMKj1xL8HDTM12rdXLRYw8DgiCUnQn",
+   "dex": "pumpswap",
+   "pair": "GWc8HL8vCGMnmg3n9pC4tmWafYiWpuoxvKrrhzDVZyJf",
+   "mcap": 24006,
+   "liq": 11262.31,
+   "vol": 261976.34,
+   "window": "h1",
+   "buys": 5191,
+   "sells": 3875,
+   "ch5m": 4.98,
+   "ch1h": -33.74,
+   "ageH": 0.83,
+   "description": "labs",
+   "ctoProfile": false,
+   "volLiq": 23.3,
+   "baseScore": 55,
+   "liqPctMc": 46.9,
+   "ch24h": -33.74,
+   "narratives": [],
+   "estFeesSol": 36.47,
+   "priceUsd": 2.509e-05,
+   "socials": [
+    "https://x.com/intelligentdog9/status/2118692255347159399",
+    "https://x.com/toly/status/2118695563772518866"
+   ],
+   "websites": [
+    "https://x.com/toly/status/2118695563772518866"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/gwc8hl8vcgmnmg3n9pc4tmwafyiwpuoxvkrrhzdvzyjf",
+    "pumpfun": "https://pump.fun/coin/4FHEBKNYy6BZ1QFMKj1xL8HDTM12rdXLRYw8DgiCUnQn",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=4FHEBKNYy6BZ1QFMKj1xL8HDTM12rdXLRYw8DgiCUnQn&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/4FHEBKNYy6BZ1QFMKj1xL8HDTM12rdXLRYw8DgiCUnQn",
+    "fomo": "https://fomo.family/tokens/solana/4FHEBKNYy6BZ1QFMKj1xL8HDTM12rdXLRYw8DgiCUnQn",
+    "axiom": "https://axiom.trade/t/4FHEBKNYy6BZ1QFMKj1xL8HDTM12rdXLRYw8DgiCUnQn?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=4FHEBKNYy6BZ1QFMKj1xL8HDTM12rdXLRYw8DgiCUnQn",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24LABS&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=LABS"
+   },
+   "top10Pct": 20.38,
+   "clusterPct": 0,
+   "clusterSource": "rugcheck_insiders",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 0,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "4tKiUbkTbbcPqrTDsjmMWgZWZ7mZucMKJqk2nHE2HP4f",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/4tKiUbkTbbcPqrTDsjmMWgZWZ7mZucMKJqk2nHE2HP4f",
+     "pumpfun": "https://pump.fun/profile/4tKiUbkTbbcPqrTDsjmMWgZWZ7mZucMKJqk2nHE2HP4f"
+    },
+    "funder": null,
+    "firstTs": null,
+    "maxTxDay": 3000,
+    "devTxCount": 3000,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 36.47,
+    "maxSingleHolderPct": 3.27,
+    "freshWallets": 0,
+    "insiderNetworks": []
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.3,
+     3.2,
+     2.9,
+     2.4,
+     1.6
+    ],
+    "top5Pct": 13.4,
+    "count": 1575,
+    "whalePct": 11.8,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 0
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 89,
+    "botN": "8/9",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 33,
+    "freshN": "3/9"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 11243,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 6.33,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 17.7
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "89% bot-like top holders"
+    ],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 6.3
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 45,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "89% bot-like holders (8/9 of top holders)"
+    ],
+    [
+     "amber",
+     "33% fresh wallets (first tx \u22647d before launch) (3/9 of top holders)"
+    ],
+    [
+     "amber",
+     "volume 23.3x liquidity, possibly inflated"
+    ]
+   ],
+   "chartAth": {
+    "price": 7.896689075323528e-05,
+    "mc": 75555,
+    "t": 1793971800,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1793972732,
+    "mc": 41656
+   },
+   "odds": {
+    "n": 165,
+    "x2": 28,
+    "rug": 61
+   },
+   "signalAt": 1793974587
+  },
+  {
    "symbol": "APPLEPAID",
    "name": "ApplePaid",
    "chain": "solana",
