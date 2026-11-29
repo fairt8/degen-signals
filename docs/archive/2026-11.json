@@ -3,6 +3,202 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "HALO",
+   "name": "HaloPad",
+   "chain": "solana",
+   "mint": "G2apw4XQdSfTv9836JHWhRZGyqG43m93eMEF4zjnpump",
+   "dex": "pumpswap",
+   "pair": "BQEGbgPbo9Z2Wyv5tW8a1B3urhLh6knpCFv2r6k8UdNL",
+   "mcap": 45458,
+   "liq": 18162.05,
+   "vol": 283162.23,
+   "window": "h1",
+   "buys": 3962,
+   "sells": 3067,
+   "ch5m": 0.51,
+   "ch1h": -6.4,
+   "ageH": 0.85,
+   "description": "Where Solana meets Elysium. Trade any pair or launch on Elysium, entirely with SOL.",
+   "ctoProfile": false,
+   "volLiq": 15.6,
+   "baseScore": 57,
+   "liqPctMc": 40.0,
+   "ch24h": -6.4,
+   "narratives": [],
+   "estFeesSol": null,
+   "priceUsd": 4.746e-05,
+   "socials": [
+    "https://x.com/TryHaloPad"
+   ],
+   "websites": [
+    "https://tryhalopad.fun/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/bqegbgpbo9z2wyv5tw8a1b3urhlh6knpcfv2r6k8udnl",
+    "pumpfun": "https://pump.fun/coin/G2apw4XQdSfTv9836JHWhRZGyqG43m93eMEF4zjnpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=G2apw4XQdSfTv9836JHWhRZGyqG43m93eMEF4zjnpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/G2apw4XQdSfTv9836JHWhRZGyqG43m93eMEF4zjnpump",
+    "fomo": "https://fomo.family/tokens/solana/G2apw4XQdSfTv9836JHWhRZGyqG43m93eMEF4zjnpump",
+    "axiom": "https://axiom.trade/t/G2apw4XQdSfTv9836JHWhRZGyqG43m93eMEF4zjnpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=G2apw4XQdSfTv9836JHWhRZGyqG43m93eMEF4zjnpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24HALO&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=HALO"
+   },
+   "top10Pct": 24.67,
+   "clusterPct": 1.35,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 6,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "B7b78xttmgGxyXNwE5LSNhrSzovJpPUsDGSCBjXwLQVb",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/B7b78xttmgGxyXNwE5LSNhrSzovJpPUsDGSCBjXwLQVb",
+     "pumpfun": "https://pump.fun/profile/B7b78xttmgGxyXNwE5LSNhrSzovJpPUsDGSCBjXwLQVb"
+    },
+    "funder": null,
+    "firstTs": 1793886604,
+    "maxTxDay": 93,
+    "devTxCount": 97,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": null,
+    "maxSingleHolderPct": 3.5,
+    "freshWallets": 1,
+    "insiderNetworks": [
+     {
+      "id": "yummy-aqua-ibis",
+      "size": 6,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.5,
+     3.3,
+     3.1,
+     2.5,
+     2.5
+    ],
+    "top5Pct": 14.9,
+    "count": 1985,
+    "whalePct": 19.1,
+    "insiderPct": 0,
+    "freshWallets": 1,
+    "clusterPct": 1.35
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 75,
+    "botN": "6/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 12,
+    "freshN": "1/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 14931,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 6.65,
+    "sniper": 0.0,
+    "bundler": 0.02,
+    "dev": 0.75,
+    "insider": 0.0,
+    "top10": 19.86
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "75% bot-like top holders"
+    ],
+    "warns": [
+     "6 insider wallets (rugcheck graph)"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.8,
+     "cluster": 6.7
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 47,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "75% bot-like holders (6/8 of top holders)"
+    ]
+   ],
+   "chartAth": {
+    "price": 0.00012956839015145099,
+    "mc": 124103,
+    "t": 1793961600,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1793960132,
+    "mc": 32375.38
+   },
+   "odds": {
+    "n": 163,
+    "x2": 28,
+    "rug": 61
+   },
+   "signalAt": 1793963800
+  },
+  {
    "symbol": "LUNOX",
    "name": "LUNOX",
    "chain": "solana",
