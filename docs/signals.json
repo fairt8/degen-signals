@@ -1,8 +1,10 @@
 {
- "updatedAt": 1795993418,
+ "updatedAt": 1795994273,
  "window": "h1",
- "lastRunErrors": [],
- "candidates": 106,
+ "lastRunErrors": [
+  "holder lookup failed Spud: HTTP Error 400: Bad Request"
+ ],
+ "candidates": 103,
  "cheapPass": 1,
  "tokens": [
   {
@@ -40131,6 +40133,10 @@
     [
      1795993273,
      3.925e-05
+    ],
+    [
+     1795994145,
+     3.915e-05
     ]
    ],
    "trend": null,
@@ -40177,13 +40183,13 @@
     "liq": 12685.46,
     "liqMax": 12685.46
    },
-   "last": 3.925e-05,
-   "lastT": 1795993273,
+   "last": 3.915e-05,
+   "lastT": 1795994145,
    "maxSrc": "chart",
    "athSrc": "chart",
    "chartT": 1795993273,
-   "minPrice": 3.925e-05,
-   "lastPct": 21.6,
+   "minPrice": 3.915e-05,
+   "lastPct": 21.3,
    "milestones": {}
   },
   {
@@ -40217,10 +40223,18 @@
     [
      1795993273,
      0.0001198
+    ],
+    [
+     1795994145,
+     0.000115
     ]
    ],
    "trend": "fading",
-   "h1": null,
+   "h1": {
+    "price": 0.000115,
+    "pct": -32.1,
+    "maxX": 1.17
+   },
    "h24": null,
    "hit2x": false,
    "hit5x": false,
@@ -40251,7 +40265,7 @@
     ]
    },
    "athMc": 306893,
-   "athT": 1795985700,
+   "athT": 1795985400,
    "lp": {
     "status": "burned",
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
@@ -40262,13 +40276,13 @@
     "liq": 25215.73,
     "liqMax": 29927.09
    },
-   "last": 0.0001198,
-   "lastT": 1795993273,
+   "last": 0.000115,
+   "lastT": 1795994145,
    "maxSrc": "chart",
    "athSrc": "chart",
-   "chartT": 1795992332,
+   "chartT": 1795994145,
    "minPrice": 0.0001055,
-   "lastPct": -29.3,
+   "lastPct": -32.1,
    "milestones": {},
    "lpEvents": {}
   },
@@ -40371,6 +40385,10 @@
     [
      1795993273,
      1.739e-06
+    ],
+    [
+     1795994145,
+     1.728e-06
     ]
    ],
    "trend": "up",
@@ -40411,17 +40429,17 @@
    "athMc": 193619,
    "athT": 1795974300,
    "lp": {
-    "status": "unknown",
-    "label": "n/a (rugcheck unavailable)",
-    "pct": null,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
     "unlock": null,
-    "t": 1795992343,
+    "t": 1795994151,
     "pctMax": 100,
-    "liq": 1803.77,
+    "liq": 1792.5,
     "liqMax": 27697.52
    },
-   "last": 1.739e-06,
-   "lastT": 1795993273,
+   "last": 1.728e-06,
+   "lastT": 1795994145,
    "maxSrc": "chart",
    "athSrc": "chart",
    "chartT": 1795992332,
@@ -40489,12 +40507,12 @@
     "liq": 5943.3,
     "liqMax": 21233.94
    },
-   "last": 6.878e-06,
-   "lastT": 1795993273,
+   "last": 6.595e-06,
+   "lastT": 1795994145,
    "athSrc": "chart",
    "chartT": 1795990532,
    "minPrice": 6.502e-06,
-   "lastPct": -82.8,
+   "lastPct": -83.5,
    "milestones": {},
    "maxSrc": "chart",
    "lpEvents": {}
@@ -40554,17 +40572,17 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795992343,
+    "t": 1795994151,
     "pctMax": 100,
-    "liq": 15455.2,
+    "liq": 15135.69,
     "liqMax": 26138.9
    },
-   "last": 5.218e-05,
-   "lastT": 1795993273,
+   "last": 5.134e-05,
+   "lastT": 1795994145,
    "athSrc": "chart",
    "chartT": 1795990532,
    "minPrice": 3.21e-05,
-   "lastPct": -48.2,
+   "lastPct": -49.0,
    "milestones": {},
    "lpEvents": {},
    "maxSrc": "chart"
@@ -40701,7 +40719,7 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795992343,
+    "t": 1795994151,
     "pctMax": 100,
     "liq": 3449.29,
     "liqMax": 16588.68
@@ -40849,11 +40867,11 @@
    "athMc": 249098,
    "athT": 1795839000,
    "lp": {
-    "status": "unknown",
-    "label": "n/a (rugcheck unavailable)",
-    "pct": null,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100,
     "liq": 1908.8,
     "liqMax": 25407.11
@@ -40927,9 +40945,9 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795992343,
+    "t": 1795994151,
     "pctMax": 100,
-    "liq": 7734.13,
+    "liq": 6670.14,
     "liqMax": 22446.47
    },
    "last": 2.63e-05,
@@ -41232,9 +41250,9 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100,
-    "liq": 5956.28,
+    "liq": 5847.91,
     "liqMax": 20586.95
    },
    "last": 1.606e-05,
@@ -41596,7 +41614,7 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100,
     "liq": 1712.26,
     "liqMax": 12851.95
@@ -41963,11 +41981,11 @@
    "athMc": 41140,
    "athT": 1795697700,
    "lp": {
-    "status": "burned",
-    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
-    "pct": 100,
+    "status": "unknown",
+    "label": "n/a (rugcheck unavailable)",
+    "pct": null,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100,
     "liq": 2037.01,
     "liqMax": 11908.43
@@ -42038,7 +42056,7 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100.0,
     "liq": 5697.82,
     "liqMax": 12490.35
@@ -42554,11 +42572,11 @@
    "athMc": null,
    "athT": null,
    "lp": {
-    "status": "unknown",
-    "label": "n/a (rugcheck unavailable)",
-    "pct": null,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100,
     "liq": 3040.75,
     "liqMax": 15719.31
@@ -42630,7 +42648,7 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100,
     "liq": 1941.64,
     "liqMax": 25989.78
@@ -42701,12 +42719,12 @@
    "athT": 1795527000,
    "lp": {
     "status": "burned+locked",
-    "label": "\ud83d\udd25\ud83d\udd12 Burned+locked 100% (locker ~78.6%)",
+    "label": "\ud83d\udd25\ud83d\udd12 Burned+locked 100% (locker ~79.2%)",
     "pct": 100,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100,
-    "liq": 14737.12,
+    "liq": 14810.43,
     "liqMax": 35588.52
    },
    "last": 0.0001314,
@@ -43007,9 +43025,9 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100,
-    "liq": 5483.44,
+    "liq": 5402.4,
     "liqMax": 39391.23
    },
    "last": 1.331e-05,
@@ -43079,7 +43097,7 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100,
     "liq": 2421.03,
     "liqMax": 11159.79
@@ -43153,7 +43171,7 @@
     "label": "n/a (rugcheck unavailable)",
     "pct": null,
     "unlock": null,
-    "t": 1795991435,
+    "t": 1795994151,
     "pctMax": 100,
     "liq": 1629.26,
     "liqMax": 10680.65
@@ -59720,9 +59738,9 @@
  "stats": {
   "signals": 368,
   "h1": {
-   "n": 366,
-   "winRate": 28.7,
-   "avg": 45.1,
+   "n": 367,
+   "winRate": 28.6,
+   "avg": 44.9,
    "best": 22180.5,
    "worst": -99.4
   },
@@ -59742,10 +59760,10 @@
    "n": 1,
    "wins": 1,
    "winRate": 100.0,
-   "totalPnl": 21.6,
-   "avgPnl": 21.6,
-   "best": "Spud +22%",
-   "worst": "Spud +22%",
+   "totalPnl": 21.3,
+   "avgPnl": 21.3,
+   "best": "Spud +21%",
+   "worst": "Spud +21%",
    "basis": {
     "24h": 0,
     "live": 1
@@ -59758,18 +59776,18 @@
    },
    "tpWins": 1,
    "tpWinRate": 100.0,
-   "tpTotalPnl": 21.6,
-   "tpAvgPnl": 21.6
+   "tpTotalPnl": 21.3,
+   "tpAvgPnl": 21.3
   },
   "week": {
    "signals": 1,
    "n": 1,
    "wins": 1,
    "winRate": 100.0,
-   "totalPnl": 21.6,
-   "avgPnl": 21.6,
-   "best": "Spud +22%",
-   "worst": "Spud +22%",
+   "totalPnl": 21.3,
+   "avgPnl": 21.3,
+   "best": "Spud +21%",
+   "worst": "Spud +21%",
    "basis": {
     "24h": 0,
     "live": 1
@@ -59782,15 +59800,15 @@
    },
    "tpWins": 1,
    "tpWinRate": 100.0,
-   "tpTotalPnl": 21.6,
-   "tpAvgPnl": 21.6
+   "tpTotalPnl": 21.3,
+   "tpAvgPnl": 21.3
   },
   "month": {
    "signals": 258,
    "n": 258,
    "wins": 22,
    "winRate": 8.5,
-   "totalPnl": -16350.1,
+   "totalPnl": -16354.7,
    "avgPnl": -63.4,
    "best": "Mogmas +490%",
    "worst": "Quacky -99%",
@@ -59818,7 +59836,7 @@
    },
    "tpWins": 93,
    "tpWinRate": 36.0,
-   "tpTotalPnl": -10584.0,
+   "tpTotalPnl": -10588.6,
    "tpAvgPnl": -41.0
   },
   "all": {
@@ -59826,8 +59844,8 @@
    "n": 368,
    "wins": 33,
    "winRate": 9.0,
-   "totalPnl": -23569.4,
-   "avgPnl": -64.0,
+   "totalPnl": -23574.0,
+   "avgPnl": -64.1,
    "best": "Mogmas +490%",
    "worst": "Quacky -99%",
    "basis": {
@@ -59854,8 +59872,8 @@
    },
    "tpWins": 122,
    "tpWinRate": 33.2,
-   "tpTotalPnl": -16279.6,
-   "tpAvgPnl": -44.2
+   "tpTotalPnl": -16284.2,
+   "tpAvgPnl": -44.3
   }
  },
  "statsBasis": "24h result where available, else live price; all-time includes archived signals",
