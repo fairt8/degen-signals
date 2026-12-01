@@ -3,6 +3,199 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "CEILING",
+   "name": "CeilingDotFun",
+   "chain": "solana",
+   "mint": "EFCLz5dNa7kjsGqEZ3QhaKNozcAgJChNP78koKyppump",
+   "dex": "pumpswap",
+   "pair": "A9aovhkLEeHg2C5xjqCYbXBbuExWKgUM8F6XzHxWodft",
+   "mcap": 25284,
+   "liq": 11235.09,
+   "vol": 185611.3,
+   "window": "h1",
+   "buys": 2012,
+   "sells": 1585,
+   "ch5m": 14.71,
+   "ch1h": -39.34,
+   "ageH": 0.53,
+   "description": "The asset-backed launchpad on Solana. Launch tokens paired with stocks, pre-IPOs & memecoins. Trading fees fuel automated asset purchases and holder airdrops",
+   "ctoProfile": false,
+   "volLiq": 16.5,
+   "baseScore": 68,
+   "liqPctMc": 44.4,
+   "ch24h": -39.34,
+   "narratives": [
+    "AI / Agents",
+    "Meme culture"
+   ],
+   "estFeesSol": 25.81,
+   "priceUsd": 2.53e-05,
+   "socials": [
+    "https://x.com/CeilingDotFun"
+   ],
+   "websites": [
+    "https://ceilingdotfun.xyz/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/a9aovhkleehg2c5xjqcybxbbuexwkgum8f6xzhxwodft",
+    "pumpfun": "https://pump.fun/coin/EFCLz5dNa7kjsGqEZ3QhaKNozcAgJChNP78koKyppump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=EFCLz5dNa7kjsGqEZ3QhaKNozcAgJChNP78koKyppump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/EFCLz5dNa7kjsGqEZ3QhaKNozcAgJChNP78koKyppump",
+    "fomo": "https://fomo.family/tokens/solana/EFCLz5dNa7kjsGqEZ3QhaKNozcAgJChNP78koKyppump",
+    "axiom": "https://axiom.trade/t/EFCLz5dNa7kjsGqEZ3QhaKNozcAgJChNP78koKyppump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=EFCLz5dNa7kjsGqEZ3QhaKNozcAgJChNP78koKyppump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24CEILING&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=CEILING"
+   },
+   "top10Pct": 22.03,
+   "clusterPct": 0,
+   "clusterSource": "rugcheck_insiders",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 0,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "GRXDWP2x4JmVTnCP1vH3DNTKvnERk3ZQ7srZHLKyknsS",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/GRXDWP2x4JmVTnCP1vH3DNTKvnERk3ZQ7srZHLKyknsS",
+     "pumpfun": "https://pump.fun/profile/GRXDWP2x4JmVTnCP1vH3DNTKvnERk3ZQ7srZHLKyknsS"
+    },
+    "funder": "Cy5iUsnUork26ZXQoQc4WZySgwgKRdqKseE7UGHAqeHm",
+    "firstTs": 1793992406,
+    "maxTxDay": 25,
+    "devTxCount": 25,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 25.81,
+    "maxSingleHolderPct": 3.17,
+    "freshWallets": 0,
+    "insiderNetworks": []
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.2,
+     3.0,
+     2.7,
+     2.7,
+     1.9
+    ],
+    "top5Pct": 13.6,
+    "count": 826,
+    "whalePct": 11.6,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 0
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 67,
+    "botN": "6/9",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 11,
+    "freshN": "1/9"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 11033,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 11.83,
+    "sniper": 1.61,
+    "bundler": 9.47,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 15.28
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "67% bot-like top holders"
+    ],
+    "warns": [
+     "bundlers 9.5%"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 1.6,
+     "bundler": 9.5,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 11.8
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 58,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "67% bot-like holders (6/9 of top holders)"
+    ]
+   ],
+   "chartAth": {
+    "price": 5.3697181322146247e-05,
+    "mc": 53663,
+    "t": 1793992200,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1793993432,
+    "mc": 23725
+   },
+   "odds": {
+    "n": 168,
+    "x2": 29,
+    "rug": 60
+   },
+   "signalAt": 1793994419
+  },
+  {
    "symbol": "BORDERLESS",
    "name": "Borderless",
    "chain": "solana",
