@@ -11767,6 +11767,98 @@
  ],
  "journal": [
   {
+   "mint": "3kRQDKPGqMWwBdGjiVPpPqVzFsnYG5PDqvrVz1D2pump",
+   "symbol": "tipr",
+   "chain": "solana",
+   "t0": 1793505670,
+   "price0": 5.529e-05,
+   "mcap0": 55236,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/6qfkd7d8rafvan1fc76m5mtqar3khrhpxpwmqvl6ndxt",
+   "maxPrice": 0.01115,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 0.0003226,
+    "pct": 483.5,
+    "maxX": 5.95
+   },
+   "h24": {
+    "price": 9.341e-06,
+    "pct": -83.1,
+    "maxX": 201.66
+   },
+   "hit2x": true,
+   "hit5x": true,
+   "msgId": {
+    "1318404489": 678,
+    "-1004348482526": 2130
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.1,
+     "bundler": 0.3,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 1.4
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 345639,
+   "athT": 1793510100,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1794106842,
+    "pctMax": 100,
+    "liq": 2894.68,
+    "liqMax": 529110.18
+   },
+   "last": 9.341e-06,
+   "lastT": 1793592932,
+   "athSrc": "chart",
+   "chartT": 1793578532,
+   "minPrice": 9.341e-06,
+   "lastPct": -83.1,
+   "milestones": {
+    "2": 1793507469,
+    "5": 1793510132,
+    "10": 1793558732,
+    "15": 1793558732,
+    "20": 1793558732,
+    "30": 1793585749,
+    "50": 1793585749,
+    "60": 1793585749,
+    "70": 1793585749,
+    "80": 1793585749,
+    "90": 1793585749,
+    "100": 1793585749,
+    "150": 1793585749,
+    "200": 1793585749
+   },
+   "topMilestone": 200.0,
+   "topMilestoneT": 1793585749,
+   "lpEvents": {
+    "pulled": 1793561443
+   },
+   "maxSrc": "chart"
+  },
+  {
    "mint": "DZrVCDqSyUBFoFJWJCVELhzL4cTFYWpCMirnv91TTTSH",
    "symbol": "CHUDBOB",
    "chain": "solana",
