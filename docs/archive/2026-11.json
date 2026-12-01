@@ -3,6 +3,215 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "PROPFUN",
+   "name": "propfun",
+   "chain": "solana",
+   "mint": "FoufDb9hXygVYT58SVDAFhbd98k3D93xYHtd9eCewQPk",
+   "dex": "raydium",
+   "pair": "EhQ1zDc7wyHgwG6AkR8EfGVTUY7ZyD9poToDBkcxvr5",
+   "mcap": 44302,
+   "liq": 17924.79,
+   "vol": 55057.9,
+   "window": "h1",
+   "buys": 825,
+   "sells": 580,
+   "ch5m": 1.29,
+   "ch1h": 20.25,
+   "ageH": 0.31,
+   "description": "We built a prop firm on Solana and forgot to hire anyone, so the chain grades you and pays you.",
+   "ctoProfile": false,
+   "volLiq": 3.1,
+   "baseScore": 54,
+   "liqPctMc": 40.5,
+   "ch24h": 20.25,
+   "narratives": [],
+   "estFeesSol": 7.68,
+   "priceUsd": 4.43e-05,
+   "socials": [
+    "https://x.com/propfuncc"
+   ],
+   "websites": [
+    "https://propfun.cc/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/ehq1zdc7wyhgwg6akr8efgvtuy7zyd9potodbkcxvr5",
+    "pumpfun": "https://pump.fun/coin/FoufDb9hXygVYT58SVDAFhbd98k3D93xYHtd9eCewQPk",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=FoufDb9hXygVYT58SVDAFhbd98k3D93xYHtd9eCewQPk&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/FoufDb9hXygVYT58SVDAFhbd98k3D93xYHtd9eCewQPk",
+    "fomo": "https://fomo.family/tokens/solana/FoufDb9hXygVYT58SVDAFhbd98k3D93xYHtd9eCewQPk",
+    "axiom": "https://axiom.trade/t/FoufDb9hXygVYT58SVDAFhbd98k3D93xYHtd9eCewQPk?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=FoufDb9hXygVYT58SVDAFhbd98k3D93xYHtd9eCewQPk",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24PROPFUN&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=PROPFUN"
+   },
+   "top10Pct": 20.45,
+   "clusterPct": 6.17,
+   "clusterSource": "rpc_common_funder",
+   "clusters": [
+    {
+     "funder": "2UPzAimP45QrxJbp5GvxtGYSgdQ1yxYemL6oZrTgMt4s",
+     "wallets": [
+      "4yoZk4uF3g8PGPx93jSmySZBdWDbGwSnBbB9Jpn4d3Nc",
+      "AXRYj73pDWKGtiCciA41qQRyKkyk7FaMwtJeviFSAFp2",
+      "Hfub4RjU5XnYLwhEcxC5gJBj3pcv6aHahdzzQNp22EYE"
+     ],
+     "pct": 6.17
+    }
+   ],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 4,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": null,
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+     "pumpfun": "https://pump.fun/profile/WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh"
+    },
+    "funder": null,
+    "firstTs": null,
+    "maxTxDay": 3000,
+    "devTxCount": 3000,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 7.68,
+    "maxSingleHolderPct": 2.85,
+    "freshWallets": 1,
+    "insiderNetworks": [
+     {
+      "id": "radiant-purple-bat",
+      "size": 4,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": false,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     2.9,
+     2.6,
+     2.6,
+     2.5,
+     2.2
+    ],
+    "top5Pct": 12.8,
+    "count": 805,
+    "whalePct": 12.8,
+    "insiderPct": 0,
+    "freshWallets": 1,
+    "clusterPct": 6.17
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 50,
+    "botN": "4/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 50,
+    "freshN": "4/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "raydium_cpmm",
+    "src": "rugcheck",
+    "lockedUsd": 18553,
+    "unlock": null,
+    "lpUsd": 18553,
+    "status": "locked",
+    "lockPct": 96.7,
+    "label": "\ud83d\udd12 Locked 100%"
+   },
+   "insightx": {
+    "cluster": 1.91,
+    "sniper": 0.0,
+    "bundler": 15.02,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 17.74
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "bundlers 15.0% > 15%"
+    ],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP locked"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 15.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 1.9
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 44,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "50% bot-like holders (4/8 of top holders)"
+    ],
+    [
+     "red",
+     "50% fresh wallets (first tx \u22647d before launch) (4/8 of top holders)"
+    ]
+   ],
+   "chartAth": {
+    "price": 6.106739054856377e-05,
+    "mc": 61070,
+    "t": 1794056400,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1794057417,
+    "mc": 44302
+   },
+   "odds": {
+    "n": 174,
+    "x2": 29,
+    "rug": 60
+   },
+   "signalAt": 1794057434
+  },
+  {
    "symbol": "cig",
    "name": "cig",
    "chain": "solana",
