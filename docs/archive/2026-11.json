@@ -14990,6 +14990,82 @@
  ],
  "journal": [
   {
+   "mint": "7uwr9Zoz8WW9UyRVC22nmmAXRbPoFTUpVjsN8q7kids",
+   "symbol": "KIDS",
+   "chain": "solana",
+   "t0": 1793648755,
+   "price0": 2.811e-05,
+   "mcap0": 26012,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/5lyyrqglvey9czotbxrugjs5cnhumzrnrv8gdf7nxfqo",
+   "maxPrice": 0.00012023740505912515,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 8.313e-05,
+    "pct": 195.7,
+    "maxX": 3.86
+   },
+   "h24": {
+    "price": 2.363e-05,
+    "pct": -15.9,
+    "maxX": 4.28
+   },
+   "hit2x": true,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 750,
+    "-1004348482526": 2202
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "PASS",
+    "reasons": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.9,
+     "bundler": 0.9,
+     "insider": 0.0,
+     "dev": 0.9,
+     "cluster": 4.0
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 111284,
+   "athT": 1793653200,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1794252643,
+    "pctMax": 100,
+    "liq": 3464.09,
+    "liqMax": 22047.57
+   },
+   "last": 2.363e-05,
+   "lastT": 1793735181,
+   "maxSrc": "chart",
+   "athSrc": "chart",
+   "chartT": 1793690180,
+   "minPrice": 1.237e-05,
+   "lastPct": -15.9,
+   "milestones": {
+    "2": 1793652332
+   },
+   "lpEvents": {},
+   "topMilestone": 2.0,
+   "topMilestoneT": 1793652332
+  },
+  {
    "mint": "8KwLDzEDYdp9hP8YNsx29Kjzp3pNHTacQHdYgjibpump",
    "symbol": "pumpcat",
    "chain": "solana",
