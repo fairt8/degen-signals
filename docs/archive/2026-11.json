@@ -15178,6 +15178,77 @@
  ],
  "journal": [
   {
+   "mint": "wDSAqt4tEZpDAwB9XY6ejkZvMFuT1zUMjUh67txeYhf",
+   "symbol": "HEDGE",
+   "chain": "solana",
+   "t0": 1793661385,
+   "price0": 0.0002044,
+   "mcap0": 204420,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/ishesmywetrsksuafp9xc16zy1w3ujv3idwacsnyric",
+   "maxPrice": 0.0002173,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 0.0001381,
+    "pct": -32.4,
+    "maxX": 1.06
+   },
+   "h24": {
+    "price": 2.542e-05,
+    "pct": -87.6,
+    "maxX": 1.06
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 769,
+    "-1004348482526": 2215
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "mint+freeze revoked",
+     "LP locked"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.2,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 7.7
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "InsightX"
+    ]
+   },
+   "athMc": 418064,
+   "athT": 1793653500,
+   "lp": {
+    "status": "locked",
+    "label": "\ud83d\udd12 Locked 100.0%",
+    "pct": 100.0,
+    "unlock": null,
+    "t": 1794263443,
+    "pctMax": 100.0,
+    "liq": 36935.66,
+    "liqMax": 94802.35
+   },
+   "last": 2.542e-05,
+   "lastT": 1793748632,
+   "athSrc": "chart",
+   "chartT": 1793712632,
+   "minPrice": 2.415e-05,
+   "lastPct": -87.6,
+   "milestones": {},
+   "lpEvents": {}
+  },
+  {
    "mint": "B1FxS86N8hEBTgKMpt29yPB9VzPxXUgNY7AzdjGZpump",
    "symbol": "SLM",
    "chain": "solana",
