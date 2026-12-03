@@ -3,6 +3,218 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "world",
+   "name": "world",
+   "chain": "solana",
+   "mint": "worLdk8XAAFzy3V7bnwFSkgamWLaAF4rYwwnKZitBRJ",
+   "dex": "pumpswap",
+   "pair": "4wgnCCW2A4WLDV19MG4uzSa3jXUy6gVAtWbHhgeai6bb",
+   "mcap": 24155,
+   "liq": 10648.64,
+   "vol": 53256.07,
+   "window": "h1",
+   "buys": 1141,
+   "sells": 1148,
+   "ch5m": 6.12,
+   "ch1h": -32.54,
+   "ageH": 0.53,
+   "description": "Sending a token to a new wallet can require creating a token account first. That account needs a minimum SOL balance, commonly called rent. At scale, funding those accounts becomes a real constraint o",
+   "ctoProfile": false,
+   "volLiq": 5.0,
+   "baseScore": 51,
+   "liqPctMc": 44.1,
+   "ch24h": -32.54,
+   "narratives": [],
+   "estFeesSol": 7.72,
+   "priceUsd": 2.417e-05,
+   "socials": [
+    "https://x.com/wrlddropsol"
+   ],
+   "websites": [
+    "https://wrlddrop.com/",
+    "https://wrlddrop.com/whitepaper"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/4wgnccw2a4wldv19mg4uzsa3jxuy6gvatwbhhgeai6bb",
+    "pumpfun": "https://pump.fun/coin/worLdk8XAAFzy3V7bnwFSkgamWLaAF4rYwwnKZitBRJ",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=worLdk8XAAFzy3V7bnwFSkgamWLaAF4rYwwnKZitBRJ&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/worLdk8XAAFzy3V7bnwFSkgamWLaAF4rYwwnKZitBRJ",
+    "fomo": "https://fomo.family/tokens/solana/worLdk8XAAFzy3V7bnwFSkgamWLaAF4rYwwnKZitBRJ",
+    "axiom": "https://axiom.trade/t/worLdk8XAAFzy3V7bnwFSkgamWLaAF4rYwwnKZitBRJ?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=worLdk8XAAFzy3V7bnwFSkgamWLaAF4rYwwnKZitBRJ",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24world&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=world"
+   },
+   "top10Pct": 17.2,
+   "clusterPct": 7.05,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 7019,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "worLdjbPQdFkN2DKfPvg7FLkiQTu7Q6JRACjWTrLFGo",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/worLdjbPQdFkN2DKfPvg7FLkiQTu7Q6JRACjWTrLFGo",
+     "pumpfun": "https://pump.fun/profile/worLdjbPQdFkN2DKfPvg7FLkiQTu7Q6JRACjWTrLFGo"
+    },
+    "funder": "AafGzY9eiC5Ud3YFZQwkaKApp48cVBAT2kksGvEjhUvH",
+    "firstTs": 1794202083,
+    "maxTxDay": 2712,
+    "devTxCount": 2712,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 7.72,
+    "maxSingleHolderPct": 3.18,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "anxious-fuchsia-jellyfish",
+      "size": 5,
+      "type": "transfer"
+     },
+     {
+      "id": "juicy-orange-hyena",
+      "size": 7,
+      "type": "transfer"
+     },
+     {
+      "id": "dazzling-mango-frog",
+      "size": 5,
+      "type": "transfer"
+     },
+     {
+      "id": "calm-beige-koala",
+      "size": 7002,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.2,
+     2.8,
+     2.4,
+     1.9,
+     1.3
+    ],
+    "top5Pct": 11.6,
+    "count": 11519,
+    "whalePct": 8.4,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 7.05
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 75,
+    "botN": "6/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 0,
+    "freshN": "0/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 10359,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 3.68,
+    "sniper": 1.58,
+    "bundler": 7.96,
+    "dev": 1.05,
+    "insider": 0.18,
+    "top10": 10.18
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "75% bot-like top holders"
+    ],
+    "warns": [
+     "7019 insider wallets (rugcheck graph)"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 1.6,
+     "bundler": 8.0,
+     "insider": 0.2,
+     "dev": 1.1,
+     "cluster": 3.7
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 41,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "75% bot-like holders (6/8 of top holders)"
+    ]
+   ],
+   "chartAth": {
+    "price": 4.7797440456165345e-05,
+    "mc": 47768,
+    "t": 1794225000,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1794220232,
+    "mc": 16324.55
+   },
+   "odds": {
+    "n": 192,
+    "x2": 30,
+    "rug": 59
+   },
+   "signalAt": 1794226607
+  },
+  {
    "symbol": "CURVD",
    "name": "Curvd",
    "chain": "solana",
