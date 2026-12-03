@@ -16535,6 +16535,84 @@
  ],
  "journal": [
   {
+   "mint": "7ymF66Z6VhgNiwadtVhjTtT6U7iQRpSxeiRrhfufhigh",
+   "symbol": "HIGH",
+   "chain": "solana",
+   "t0": 1793729756,
+   "price0": 0.0001128,
+   "mcap0": 112830,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/cqvmzmwdveufa5rzkubidyr4zmdqdpoljatsw6wgspmu",
+   "maxPrice": 0.0003796,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 0.0001163,
+    "pct": 3.1,
+    "maxX": 1.21
+   },
+   "h24": {
+    "price": 0.000269,
+    "pct": 138.5,
+    "maxX": 3.37
+   },
+   "hit2x": true,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 820,
+    "-1004348482526": 2266
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "bundlers 36.6% > 15%",
+     "sniper+bundler+insider 40.0% > 30%",
+     "mint+freeze revoked",
+     "LP locked"
+    ],
+    "pct": {
+     "sniper": 3.4,
+     "bundler": 36.6,
+     "insider": 0.0,
+     "dev": 3.4,
+     "cluster": 3.5
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 346301,
+   "athT": 1793726400,
+   "lp": {
+    "status": "locked",
+    "label": "\ud83d\udd12 Locked 100.0%",
+    "pct": 100.0,
+    "unlock": null,
+    "t": 1794333637,
+    "pctMax": 100,
+    "liq": 64992.21,
+    "liqMax": 169581.58
+   },
+   "last": 0.000269,
+   "lastT": 1793817129,
+   "maxSrc": "chart",
+   "athSrc": "chart",
+   "chartT": 1793771162,
+   "minPrice": 7.017e-05,
+   "lastPct": 138.5,
+   "milestones": {
+    "2": 1793776532
+   },
+   "lpEvents": {},
+   "topMilestone": 2.0,
+   "topMilestoneT": 1793776532
+  },
+  {
    "mint": "2HbNwnhiL8HBK5mkdrcB9nbDxknPqGmJdXrtuH5fLoat",
    "symbol": "BINGUS",
    "chain": "solana",
