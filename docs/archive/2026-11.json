@@ -3,6 +3,202 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "DACITYCOIN",
+   "name": "AudaCity",
+   "chain": "solana",
+   "mint": "76indaHnwAuKrK2oBpBcPsVe1jRbYHCRYDsYuJ1MVys4",
+   "dex": "raydium",
+   "pair": "8ifMdAUcChgbBJLb6Qyrj3Z9ztWafzMM13NUmg8jWDzE",
+   "mcap": 115547,
+   "liq": 77888.96,
+   "vol": 383610.6,
+   "window": "h1",
+   "buys": 3018,
+   "sells": 2105,
+   "ch5m": 3.59,
+   "ch1h": -29.17,
+   "ageH": 0.35,
+   "description": "Official gta coin confirmed by GTA",
+   "ctoProfile": false,
+   "volLiq": 4.9,
+   "baseScore": 54,
+   "liqPctMc": 67.4,
+   "ch24h": -29.17,
+   "narratives": [],
+   "estFeesSol": null,
+   "priceUsd": 0.0001155,
+   "socials": [
+    "https://x.com/RockstarGames/status/2120154484244381738"
+   ],
+   "websites": [
+    "https://www.rockstargames.com/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/8ifmdaucchgbbjlb6qyrj3z9ztwafzmm13numg8jwdze",
+    "pumpfun": "https://pump.fun/coin/76indaHnwAuKrK2oBpBcPsVe1jRbYHCRYDsYuJ1MVys4",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=76indaHnwAuKrK2oBpBcPsVe1jRbYHCRYDsYuJ1MVys4&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/76indaHnwAuKrK2oBpBcPsVe1jRbYHCRYDsYuJ1MVys4",
+    "fomo": "https://fomo.family/tokens/solana/76indaHnwAuKrK2oBpBcPsVe1jRbYHCRYDsYuJ1MVys4",
+    "axiom": "https://axiom.trade/t/76indaHnwAuKrK2oBpBcPsVe1jRbYHCRYDsYuJ1MVys4?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=76indaHnwAuKrK2oBpBcPsVe1jRbYHCRYDsYuJ1MVys4",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24DACITYCOIN&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=DACITYCOIN"
+   },
+   "top10Pct": 18.48,
+   "clusterPct": 8.47,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 9,
+    "danger": []
+   },
+   "dev": {
+    "wallet": null,
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": null,
+    "riskNames": [],
+    "links": {
+     "solscan": null,
+     "pumpfun": null
+    }
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": null,
+    "maxSingleHolderPct": 3.23,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "ripe-sepia-hornet",
+      "size": 5,
+      "type": "transfer"
+     },
+     {
+      "id": "witty-mahogany-serval",
+      "size": 4,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.2,
+     2.6,
+     1.9,
+     1.8,
+     1.7
+    ],
+    "top5Pct": 11.3,
+    "count": 1201,
+    "whalePct": 5.9,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 8.47
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 89,
+    "botN": "8/9",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 22,
+    "freshN": "2/9"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "raydium_cpmm",
+    "src": "rugcheck",
+    "lockedUsd": 77467,
+    "unlock": null,
+    "lpUsd": 77467,
+    "status": "locked",
+    "lockPct": 100,
+    "label": "\ud83d\udd12 Locked 100%"
+   },
+   "insightx": {
+    "cluster": 14.12,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 18.14
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "89% bot-like top holders"
+    ],
+    "warns": [
+     "9 insider wallets (rugcheck graph)"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP locked"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 14.1
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 44,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "89% bot-like holders (8/9 of top holders)"
+    ]
+   ],
+   "chartAth": {
+    "price": 0.000274130662038404,
+    "mc": 274242,
+    "t": 1794319800,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1794320182,
+    "mc": 272635
+   },
+   "odds": {
+    "n": 200,
+    "x2": 31,
+    "rug": 59
+   },
+   "signalAt": 1794321085
+  },
+  {
    "symbol": "CHAINCHOMP131",
    "name": "Chainchomp131",
    "chain": "solana",
