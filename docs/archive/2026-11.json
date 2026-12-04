@@ -3,6 +3,202 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "SYGNAL",
+   "name": "SYGNAL",
+   "chain": "solana",
+   "mint": "F9DrbB5ATbAtLqt4PUbFGcVa5dAHqV3E9ucYvkEBLESS",
+   "dex": "raydium",
+   "pair": "8DDTETwNxcgK6v6878sC3vpzU7H8TCUANcBFrnuN8Zz8",
+   "mcap": 21225,
+   "liq": 13310.26,
+   "vol": 119535.99,
+   "window": "h1",
+   "buys": 1617,
+   "sells": 1166,
+   "ch5m": 36.62,
+   "ch1h": -40.44,
+   "ageH": 0.83,
+   "description": "The launchpad that pays people for yapping on Fomo, Pump, and X. Every token runs a yap campaign from its trading fees.",
+   "ctoProfile": false,
+   "volLiq": 9.0,
+   "baseScore": 58,
+   "liqPctMc": 62.7,
+   "ch24h": -40.44,
+   "narratives": [],
+   "estFeesSol": 17.27,
+   "priceUsd": 2.122e-05,
+   "socials": [
+    "https://x.com/sygnaldotfun"
+   ],
+   "websites": [
+    "https://sygnal.fun/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/8ddtetwnxcgk6v6878sc3vpzu7h8tcuancbfrnun8zz8",
+    "pumpfun": "https://pump.fun/coin/F9DrbB5ATbAtLqt4PUbFGcVa5dAHqV3E9ucYvkEBLESS",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=F9DrbB5ATbAtLqt4PUbFGcVa5dAHqV3E9ucYvkEBLESS&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/F9DrbB5ATbAtLqt4PUbFGcVa5dAHqV3E9ucYvkEBLESS",
+    "fomo": "https://fomo.family/tokens/solana/F9DrbB5ATbAtLqt4PUbFGcVa5dAHqV3E9ucYvkEBLESS",
+    "axiom": "https://axiom.trade/t/F9DrbB5ATbAtLqt4PUbFGcVa5dAHqV3E9ucYvkEBLESS?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=F9DrbB5ATbAtLqt4PUbFGcVa5dAHqV3E9ucYvkEBLESS",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24SYGNAL&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=SYGNAL"
+   },
+   "top10Pct": 22.49,
+   "clusterPct": 7.96,
+   "clusterSource": "rpc_common_funder",
+   "clusters": [
+    {
+     "funder": "Gem2VAypSg7Ai7vjDKPTtqFahpoQWkfgVkyzx3rPoTka",
+     "wallets": [
+      "HxepZUWfm7zpg427Zvrm5K3uvb7NsXdBuQ4T9277D12e",
+      "3r6nS1FWMb9vXYyh5VGY5xBbh4oH26rRjNjdtME4AtgY"
+     ],
+     "pct": 7.96
+    }
+   ],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 10,
+    "transferFeePct": 0,
+    "graphInsiders": 0,
+    "danger": []
+   },
+   "dev": {
+    "wallet": null,
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": null,
+    "riskNames": [
+     "Fee config enabled"
+    ],
+    "links": {
+     "solscan": null,
+     "pumpfun": null
+    }
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 17.27,
+    "maxSingleHolderPct": 4.48,
+    "freshWallets": 3,
+    "insiderNetworks": []
+   },
+   "orders": {
+    "dexPaid": false,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     4.5,
+     4.4,
+     3.5,
+     2.3,
+     1.9
+    ],
+    "top5Pct": 16.6,
+    "count": 802,
+    "whalePct": 14.7,
+    "insiderPct": 0,
+    "freshWallets": 3,
+    "clusterPct": 7.96
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 62,
+    "botN": "5/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 25,
+    "freshN": "2/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "raydium_cpmm",
+    "src": "rugcheck",
+    "lockedUsd": 11592,
+    "unlock": null,
+    "lpUsd": 11592,
+    "status": "locked",
+    "lockPct": 100,
+    "label": "\ud83d\udd12 Locked 100%"
+   },
+   "insightx": {
+    "cluster": 8.33,
+    "sniper": 0.0,
+    "bundler": 14.04,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 20.45
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "62% bot-like top holders"
+    ],
+    "warns": [
+     "bundlers 14.0%"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP locked"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 14.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 8.3
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 48,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "62% bot-like holders (5/8 of top holders)"
+    ]
+   ],
+   "chartAth": {
+    "price": 5.4063266476625414e-05,
+    "mc": 54076,
+    "t": 1794256800,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1794257132,
+    "mc": 17296
+   },
+   "odds": {
+    "n": 197,
+    "x2": 30,
+    "rug": 59
+   },
+   "signalAt": 1794258976
+  },
+  {
    "symbol": "LASTTRUCK",
    "name": "The Last Truck",
    "chain": "solana",
