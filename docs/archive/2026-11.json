@@ -18914,6 +18914,77 @@
  ],
  "journal": [
   {
+   "mint": "24KaBFmjyvPyvjaWfnSsvJBbSaAiAD57TPvxngzpump2",
+   "symbol": "PUMP2",
+   "chain": "solana",
+   "t0": 1793845919,
+   "price0": 7.252e-05,
+   "mcap0": 72524,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/czh9cynskjyl1vqe3xz7rib9prq9m39m2nnleybnzr6y",
+   "maxPrice": 7.252e-05,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 2.128e-05,
+    "pct": -70.7,
+    "maxX": 1.0
+   },
+   "h24": {
+    "price": 3.064e-05,
+    "pct": -57.7,
+    "maxX": 1.0
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 953,
+    "-1004348482526": 2399
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "75% bot-like top holders",
+     "mint+freeze revoked",
+     "LP locked"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 7.2,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 12.5
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "InsightX"
+    ]
+   },
+   "athMc": 139874,
+   "athT": 1793844000,
+   "lp": {
+    "status": "locked",
+    "label": "\ud83d\udd12 Locked 100%",
+    "pct": 100,
+    "unlock": null,
+    "t": 1794448837,
+    "pctMax": 100,
+    "liq": 6935.84,
+    "liqMax": 23284.46
+   },
+   "last": 3.064e-05,
+   "lastT": 1793933132,
+   "athSrc": "chart",
+   "chartT": 1793884557,
+   "minPrice": 1.942e-05,
+   "lastPct": -57.7,
+   "milestones": {},
+   "lpEvents": {}
+  },
+  {
    "mint": "7UooapEDmXmP5hRJPoYvXqYDWMVh15Gi59gYu7hopump",
    "symbol": "CALL",
    "chain": "solana",
