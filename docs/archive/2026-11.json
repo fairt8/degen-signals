@@ -3,6 +3,199 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "CASHTAG",
+   "name": "CASHTAG",
+   "chain": "solana",
+   "mint": "BoRsyzgtFw56gHqWgqb7wL45bMr9vQMF564j1Gvtcash",
+   "dex": "pumpswap",
+   "pair": "2t1QqxZK2eooiTbibDfv6BVLxepnA7MErc24SRkkBabo",
+   "mcap": 174052,
+   "liq": 33838,
+   "vol": 514002.75,
+   "window": "h1",
+   "buys": 5583,
+   "sells": 4120,
+   "ch5m": 6.07,
+   "ch1h": -57.12,
+   "ageH": 1.96,
+   "description": "Turn any cashtag into a tradable token by simply tagging @UseCashtags on X.",
+   "ctoProfile": false,
+   "volLiq": 37.1,
+   "baseScore": 59,
+   "liqPctMc": 19.4,
+   "ch24h": 423,
+   "narratives": [],
+   "estFeesSol": 189.04,
+   "priceUsd": 0.0001802,
+   "socials": [
+    "https://x.com/UseCashtags"
+   ],
+   "websites": [
+    "https://cashtags.family/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/2t1qqxzk2eooitbibdfv6bvlxepna7merc24srkkbabo",
+    "pumpfun": "https://pump.fun/coin/BoRsyzgtFw56gHqWgqb7wL45bMr9vQMF564j1Gvtcash",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=BoRsyzgtFw56gHqWgqb7wL45bMr9vQMF564j1Gvtcash&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/BoRsyzgtFw56gHqWgqb7wL45bMr9vQMF564j1Gvtcash",
+    "fomo": "https://fomo.family/tokens/solana/BoRsyzgtFw56gHqWgqb7wL45bMr9vQMF564j1Gvtcash",
+    "axiom": "https://axiom.trade/t/BoRsyzgtFw56gHqWgqb7wL45bMr9vQMF564j1Gvtcash?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=BoRsyzgtFw56gHqWgqb7wL45bMr9vQMF564j1Gvtcash",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24CASHTAG&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=CASHTAG"
+   },
+   "top10Pct": 18.17,
+   "clusterPct": 4.41,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 4,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "cashcTxrzesgpdPhY4kzf6qvAWkokjVUExM9tZJGPC9",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/cashcTxrzesgpdPhY4kzf6qvAWkokjVUExM9tZJGPC9",
+     "pumpfun": "https://pump.fun/profile/cashcTxrzesgpdPhY4kzf6qvAWkokjVUExM9tZJGPC9"
+    },
+    "funder": "tag2kqHRzyMvSEdjdShox6H6VEqDyXGNDLtcha5rvHn",
+    "firstTs": 1794330319,
+    "maxTxDay": 9,
+    "devTxCount": 14,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 189.04,
+    "maxSingleHolderPct": 3.94,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "loud-indigo-crab",
+      "size": 4,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.9,
+     2.4,
+     2.2,
+     1.6,
+     1.5
+    ],
+    "top5Pct": 11.7,
+    "count": 3422,
+    "whalePct": 8.6,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 4.41
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 100,
+    "botN": "8/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 12,
+    "freshN": "1/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 36918,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 0.51,
+    "sniper": 0.0,
+    "bundler": 8.42,
+    "dev": 0.0,
+    "insider": 0.23,
+    "top10": 11.55
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "100% bot-like top holders"
+    ],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 8.4,
+     "insider": 0.2,
+     "dev": 0.0,
+     "cluster": 0.5
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 49,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "100% bot-like holders (8/8 of top holders)"
+    ],
+    [
+     "amber",
+     "volume 37.1x liquidity, possibly inflated"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1794381332,
+    "mc": 17121.69
+   },
+   "odds": {
+    "n": 208,
+    "x2": 32,
+    "rug": 57
+   },
+   "signalAt": 1794388577
+  },
+  {
    "symbol": "ORVIX",
    "name": "ORVIX",
    "chain": "solana",
