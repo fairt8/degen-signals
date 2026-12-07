@@ -20323,6 +20323,84 @@
  ],
  "journal": [
   {
+   "mint": "3J9aZ8aJq8c5Xz7DmBHGPi1e4v6Dw1S87tatoPXYpump",
+   "symbol": "Capiboo",
+   "chain": "solana",
+   "t0": 1794029481,
+   "price0": 4.367e-05,
+   "mcap0": 42080,
+   "score": 7,
+   "devScore": -40,
+   "link": "https://dexscreener.com/solana/6mat7l6fwtg2palvqjjykvbva7sqdnntenfvxriqfbjb",
+   "maxPrice": 0.00014674494506082206,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 0.0001126,
+    "pct": 157.8,
+    "maxX": 2.58
+   },
+   "h24": {
+    "price": 1.875e-06,
+    "pct": -95.7,
+    "maxX": 3.36
+   },
+   "hit2x": true,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1094,
+    "-1004348482526": 2540
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "dev rug history",
+     "clustered 71.3% > 25%",
+     "80% bot-like top holders",
+     "rugcheck: Creator history of rugged tokens"
+    ],
+    "pct": {
+     "sniper": 0.7,
+     "bundler": 7.5,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 71.3
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 141485,
+   "athT": 1794033300,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1794629787,
+    "pctMax": 100,
+    "liq": null,
+    "liqMax": 25728.65
+   },
+   "last": 1.875e-06,
+   "lastT": 1794116732,
+   "athSrc": "chart",
+   "chartT": 1794108631,
+   "minPrice": 1.875e-06,
+   "lastPct": -95.7,
+   "milestones": {
+    "2": 1794032186
+   },
+   "maxSrc": "chart",
+   "topMilestone": 2.0,
+   "topMilestoneT": 1794032186,
+   "lpEvents": {}
+  },
+  {
    "mint": "FzmSx4UuG8Jhsrxvyt1xNtk6qFxo7KY4zGwPifKZpump",
    "symbol": "Busted",
    "chain": "solana",
