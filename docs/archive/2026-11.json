@@ -22358,6 +22358,80 @@
  ],
  "journal": [
   {
+   "mint": "nUESj13byLn6bHFFaygmf7mCQbHZvb6yKqdHjjLWmj1",
+   "symbol": "ARTCOIN",
+   "chain": "solana",
+   "t0": 1794166289,
+   "price0": 8.467e-05,
+   "mcap0": 84671,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/7uuqep5gaarvygdxw1kuehlgrjbtkq1cphzjrv4w1v3r",
+   "maxPrice": 9.446190984580193e-05,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 3.107e-05,
+    "pct": -63.3,
+    "maxX": 1.12
+   },
+   "h24": {
+    "price": 2.084e-05,
+    "pct": -75.4,
+    "maxX": 1.12
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1188,
+    "-1004348482526": 2634
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "7 insider wallets (rugcheck graph)",
+     "mint+freeze revoked",
+     "LP locked"
+    ],
+    "pct": {
+     "sniper": 0.1,
+     "bundler": 7.7,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 3.7
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 153128,
+   "athT": 1794163200,
+   "lp": {
+    "status": "locked",
+    "label": "\ud83d\udd12 Locked 100%",
+    "pct": 100,
+    "unlock": null,
+    "t": 1794769235,
+    "pctMax": 100.0,
+    "liq": null,
+    "liqMax": 57164.36
+   },
+   "last": 2.084e-05,
+   "lastT": 1794253532,
+   "athSrc": "chart",
+   "chartT": 1794240032,
+   "minPrice": 2.084e-05,
+   "lastPct": -75.4,
+   "milestones": {},
+   "maxSrc": "chart",
+   "lpEvents": {}
+  },
+  {
    "mint": "5BeD1Uc3Rz2Eha5FqGEnVUpGRNRk8khkXLXQNxynPyTx",
    "symbol": "STOKE",
    "chain": "solana",
