@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796705146,
+ "updatedAt": 1796706947,
  "window": "h1",
  "lastRunErrors": [],
- "candidates": 94,
+ "candidates": 95,
  "cheapPass": 0,
  "tokens": [
   {
@@ -40428,9 +40428,17 @@
     [
      1796705132,
      8.31e-05
+    ],
+    [
+     1796706037,
+     0.0001066
+    ],
+    [
+     1796706932,
+     0.000104
     ]
    ],
-   "trend": "fading",
+   "trend": "up",
    "h1": {
     "price": 9.326e-05,
     "pct": -34.6,
@@ -40472,17 +40480,17 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706052,
     "pctMax": 100,
-    "liq": 19396.64,
+    "liq": 21971.2,
     "liqMax": 25310.99
    },
-   "last": 8.31e-05,
-   "lastT": 1796705132,
+   "last": 0.000104,
+   "lastT": 1796706932,
    "maxSrc": "chart",
-   "chartT": 1796705132,
+   "chartT": 1796706932,
    "minPrice": 7.648e-05,
-   "lastPct": -41.7,
+   "lastPct": -27.1,
    "milestones": {},
    "lpEvents": {}
   },
@@ -40557,6 +40565,14 @@
     [
      1796705132,
      7.251e-05
+    ],
+    [
+     1796706037,
+     7.32e-05
+    ],
+    [
+     1796706932,
+     6.863e-05
     ]
    ],
    "trend": "fading",
@@ -40602,15 +40618,15 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706052,
     "pctMax": 100,
-    "liq": 25082.31,
+    "liq": 22349.62,
     "liqMax": 27370.37
    },
-   "last": 7.251e-05,
-   "lastT": 1796705132,
+   "last": 6.863e-05,
+   "lastT": 1796706932,
    "minPrice": 5.375e-05,
-   "lastPct": 23.0,
+   "lastPct": 16.4,
    "milestones": {
     "2": 1796697033
    },
@@ -40618,7 +40634,7 @@
    "topMilestone": 2.0,
    "topMilestoneT": 1796697033,
    "maxSrc": "chart",
-   "chartT": 1796704234,
+   "chartT": 1796706037,
    "athSrc": "chart"
   },
   {
@@ -40724,6 +40740,14 @@
     [
      1796705132,
      1.53e-06
+    ],
+    [
+     1796706037,
+     1.53e-06
+    ],
+    [
+     1796706932,
+     1.53e-06
     ]
    ],
    "trend": "up",
@@ -40769,20 +40793,20 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796704240,
+    "t": 1796706939,
     "pctMax": 100,
-    "liq": 1609.74,
+    "liq": 1684.29,
     "liqMax": 17746.77
    },
    "last": 1.53e-06,
-   "lastT": 1796705132,
+   "lastT": 1796706932,
    "minPrice": 1.346e-06,
    "lastPct": -98.0,
    "milestones": {
     "2": 1796690732
    },
    "maxSrc": "chart",
-   "chartT": 1796701575,
+   "chartT": 1796706037,
    "lpEvents": {},
    "topMilestone": 2.0,
    "topMilestoneT": 1796690732,
@@ -40799,104 +40823,7 @@
    "devScore": 0,
    "link": "https://dexscreener.com/solana/4mdtqv6ngyftsudiq6ur3d3anmqqzgscu3u82wtuh4d4",
    "maxPrice": 0.0003112730369287346,
-   "samples": [
-    [
-     1796684468,
-     5.86e-05
-    ],
-    [
-     1796685351,
-     4.119e-05
-    ],
-    [
-     1796686266,
-     2.821e-05
-    ],
-    [
-     1796687149,
-     2.728e-05
-    ],
-    [
-     1796688090,
-     7.395e-05
-    ],
-    [
-     1796688932,
-     7.151e-05
-    ],
-    [
-     1796689849,
-     8.001e-05
-    ],
-    [
-     1796690732,
-     0.0001068
-    ],
-    [
-     1796691632,
-     0.0001128
-    ],
-    [
-     1796692581,
-     0.0001091
-    ],
-    [
-     1796693432,
-     0.000101
-    ],
-    [
-     1796694332,
-     0.0001081
-    ],
-    [
-     1796695232,
-     0.0001326
-    ],
-    [
-     1796696132,
-     0.0002086
-    ],
-    [
-     1796697033,
-     0.0002584
-    ],
-    [
-     1796697975,
-     0.000276
-    ],
-    [
-     1796698832,
-     0.0002025
-    ],
-    [
-     1796699732,
-     0.0002074
-    ],
-    [
-     1796700664,
-     0.0002137
-    ],
-    [
-     1796701575,
-     0.0002051
-    ],
-    [
-     1796702434,
-     0.0001997
-    ],
-    [
-     1796703332,
-     0.0002507
-    ],
-    [
-     1796704234,
-     0.0002753
-    ],
-    [
-     1796705132,
-     0.0002197
-    ]
-   ],
+   "samples": [],
    "trend": "up",
    "h1": {
     "price": 7.395e-05,
@@ -40940,17 +40867,17 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706052,
     "pctMax": 100.0,
-    "liq": 33239.48,
+    "liq": 29697.12,
     "liqMax": 34784.99
    },
-   "last": 0.0002197,
-   "lastT": 1796705132,
+   "last": 0.0001984,
+   "lastT": 1796706932,
    "maxSrc": "chart",
    "chartT": 1796702434,
    "minPrice": 2.728e-05,
-   "lastPct": 305.3,
+   "lastPct": 266.0,
    "milestones": {
     "2": 1796691632,
     "5": 1796697975
@@ -41021,7 +40948,7 @@
     "liqMax": 14123.85
    },
    "last": 1.321e-06,
-   "lastT": 1796705132,
+   "lastT": 1796706932,
    "maxSrc": "chart",
    "athSrc": "chart",
    "chartT": 1796702434,
@@ -41085,16 +41012,16 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706052,
     "pctMax": 100,
-    "liq": 1836.37,
+    "liq": 1764.74,
     "liqMax": 12044.77
    },
-   "last": 1.75e-06,
-   "lastT": 1796705132,
+   "last": 1.728e-06,
+   "lastT": 1796706932,
    "athSrc": "chart",
    "chartT": 1796683532,
-   "minPrice": 1.75e-06,
+   "minPrice": 1.728e-06,
    "lastPct": -95.3,
    "milestones": {},
    "maxSrc": "chart",
@@ -41154,17 +41081,17 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706052,
     "pctMax": 100,
-    "liq": 8040.09,
+    "liq": 6263.33,
     "liqMax": 18954.6
    },
-   "last": 9.822e-06,
-   "lastT": 1796705132,
+   "last": 1.233e-05,
+   "lastT": 1796706932,
    "athSrc": "chart",
    "chartT": 1796683532,
    "minPrice": 9.822e-06,
-   "lastPct": -88.4,
+   "lastPct": -85.5,
    "milestones": {},
    "maxSrc": "chart",
    "lpEvents": {}
@@ -41224,13 +41151,13 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706052,
     "pctMax": 100,
-    "liq": 10282.26,
+    "liq": 9602.93,
     "liqMax": 15327.06
    },
-   "last": 2.504e-05,
-   "lastT": 1796705132,
+   "last": 2.503e-05,
+   "lastT": 1796706932,
    "minPrice": 1.555e-05,
    "lastPct": -57.2,
    "milestones": {},
@@ -41376,9 +41303,9 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796704240,
+    "t": 1796706939,
     "pctMax": 100,
-    "liq": 4123.78,
+    "liq": 4104.98,
     "liqMax": 13077.04
    },
    "last": 1.218e-05,
@@ -41450,7 +41377,7 @@
     "label": "\ud83d\udd12 Locked 100%",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706052,
     "pctMax": 100.0,
     "liq": 9858.91,
     "liqMax": 37665.33
@@ -41602,7 +41529,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706052,
     "pctMax": 100,
     "liq": 1600.28,
     "liqMax": 19751.41
@@ -41680,7 +41607,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706052,
     "pctMax": 100,
     "liq": null,
     "liqMax": 21648.45
@@ -41754,7 +41681,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796704240,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": 1614.72,
     "liqMax": 26752.19
@@ -41900,7 +41827,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796704240,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": 2417.92,
     "liqMax": 13220.3
@@ -42050,7 +41977,7 @@
     "label": "\ud83d\udd12 Locked 100%",
     "pct": 100,
     "unlock": null,
-    "t": 1796704240,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": 2897.12,
     "liqMax": 12798.95
@@ -42124,9 +42051,9 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796704240,
+    "t": 1796706939,
     "pctMax": 100,
-    "liq": 16304.57,
+    "liq": 16436.45,
     "liqMax": 24762.99
    },
    "last": 3.026e-05,
@@ -42202,7 +42129,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796704240,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": 1317.92,
     "liqMax": 25722.58
@@ -42278,7 +42205,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796704240,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": 1436.78,
     "liqMax": 12733.89
@@ -42426,7 +42353,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796704240,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": 2099.8,
     "liqMax": 20666.29
@@ -42861,9 +42788,9 @@
     "label": "\ud83d\udd12 Locked 100%",
     "pct": 100,
     "unlock": null,
-    "t": 1796702452,
+    "t": 1796706052,
     "pctMax": 100,
-    "liq": 4732.38,
+    "liq": 4750.73,
     "liqMax": 18283.44
    },
    "last": 4.116e-05,
@@ -42935,7 +42862,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796702452,
+    "t": 1796706052,
     "pctMax": 100,
     "liq": 1350.51,
     "liqMax": 16645.7
@@ -43008,7 +42935,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": null,
     "liqMax": 19225.37
@@ -43082,9 +43009,9 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706939,
     "pctMax": 100,
-    "liq": 8319.1,
+    "liq": 8358.08,
     "liqMax": 51953.43
    },
    "last": 4.914e-05,
@@ -43458,7 +43385,7 @@
     "label": "\ud83d\udd25\ud83d\udd12 Burned+locked 100% (locker ~88.3%)",
     "pct": 100,
     "unlock": null,
-    "t": 1796702452,
+    "t": 1796706052,
     "pctMax": 100,
     "liq": 2976.6,
     "liqMax": 12165.12
@@ -43532,7 +43459,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": 1307.16,
     "liqMax": 18819.39
@@ -43686,7 +43613,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": 2119.95,
     "liqMax": 18041.06
@@ -43759,7 +43686,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796702452,
+    "t": 1796706052,
     "pctMax": 100,
     "liq": 1883.52,
     "liqMax": 34484.98
@@ -43989,7 +43916,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796702452,
+    "t": 1796706052,
     "pctMax": 100,
     "liq": 1342.04,
     "liqMax": 11266.18
@@ -44063,7 +43990,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796702452,
+    "t": 1796706052,
     "pctMax": 100,
     "liq": null,
     "liqMax": 15307.12
@@ -44211,7 +44138,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": 1932.08,
     "liqMax": 17336.53
@@ -44284,7 +44211,7 @@
     "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
     "pct": 100,
     "unlock": null,
-    "t": 1796703339,
+    "t": 1796706939,
     "pctMax": 100,
     "liq": null,
     "liqMax": 28158.76
@@ -58547,9 +58474,9 @@
    "n": 4,
    "wins": 2,
    "winRate": 50.0,
-   "totalPnl": 188.6,
-   "avgPnl": 47.2,
-   "best": "ZAP +305%",
+   "totalPnl": 157.3,
+   "avgPnl": 39.3,
+   "best": "ZAP +266%",
    "worst": "PJ.2.1 -98%",
    "basis": {
     "24h": 0,
@@ -58563,17 +58490,17 @@
    },
    "tpWins": 3,
    "tpWinRate": 75.0,
-   "tpTotalPnl": 223.5,
-   "tpAvgPnl": 55.9
+   "tpTotalPnl": 215.1,
+   "tpAvgPnl": 53.8
   },
   "week": {
    "signals": 8,
    "n": 8,
    "wins": 2,
    "winRate": 25.0,
-   "totalPnl": -149.7,
-   "avgPnl": -18.7,
-   "best": "ZAP +305%",
+   "totalPnl": -178.1,
+   "avgPnl": -22.3,
+   "best": "ZAP +266%",
    "worst": "PJ.2.1 -98%",
    "basis": {
     "24h": 0,
@@ -58587,17 +58514,17 @@
    },
    "tpWins": 3,
    "tpWinRate": 37.5,
-   "tpTotalPnl": -114.8,
-   "tpAvgPnl": -14.4
+   "tpTotalPnl": -120.3,
+   "tpAvgPnl": -15.0
   },
   "month": {
    "signals": 51,
    "n": 51,
    "wins": 6,
    "winRate": 11.8,
-   "totalPnl": -2955.2,
-   "avgPnl": -57.9,
-   "best": "ZAP +305%",
+   "totalPnl": -2983.6,
+   "avgPnl": -58.5,
+   "best": "ZAP +266%",
    "worst": "ELON -99%",
    "basis": {
     "24h": 43,
@@ -58611,16 +58538,16 @@
    },
    "tpWins": 14,
    "tpWinRate": 27.5,
-   "tpTotalPnl": -2339.8,
-   "tpAvgPnl": -45.9
+   "tpTotalPnl": -2345.3,
+   "tpAvgPnl": -46.0
   },
   "all": {
    "signals": 420,
    "n": 420,
    "wins": 38,
    "winRate": 9.0,
-   "totalPnl": -26723.4,
-   "avgPnl": -63.6,
+   "totalPnl": -26751.8,
+   "avgPnl": -63.7,
    "best": "Mogmas +490%",
    "worst": "Quacky -99%",
    "basis": {
@@ -58647,7 +58574,7 @@
    },
    "tpWins": 135,
    "tpWinRate": 32.1,
-   "tpTotalPnl": -18818.2,
+   "tpTotalPnl": -18823.7,
    "tpAvgPnl": -44.8
   }
  },
