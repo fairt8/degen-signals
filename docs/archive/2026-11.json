@@ -3,6 +3,399 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "HODLDAYS",
+   "name": "HODLDAYS",
+   "chain": "solana",
+   "mint": "9yYFFKHiHmcYJdr299o8eJo79s7dLFTYzBfhCVGvpump",
+   "dex": "pumpswap",
+   "pair": "EUbWQyM8AmHriPsNM5Yjn8qKgdr68o1dChMyPBDp3skK",
+   "mcap": 23699,
+   "liq": 10369.02,
+   "vol": 65300.79,
+   "window": "h1",
+   "buys": 1459,
+   "sells": 3938,
+   "ch5m": 15.84,
+   "ch1h": -29.86,
+   "ageH": 0.55,
+   "description": "WE ARE NOT LEAVING",
+   "ctoProfile": false,
+   "volLiq": 6.3,
+   "baseScore": 39,
+   "liqPctMc": 43.8,
+   "ch24h": -29.86,
+   "narratives": [],
+   "estFeesSol": 10.03,
+   "priceUsd": 2.369e-05,
+   "socials": [
+    "https://x.com/HODLDAYSSOL"
+   ],
+   "websites": [
+    "https://www.hodldays.fun/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/eubwqym8amhripsnm5yjn8qkgdr68o1dchmypbdp3skk",
+    "pumpfun": "https://pump.fun/coin/9yYFFKHiHmcYJdr299o8eJo79s7dLFTYzBfhCVGvpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=9yYFFKHiHmcYJdr299o8eJo79s7dLFTYzBfhCVGvpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/9yYFFKHiHmcYJdr299o8eJo79s7dLFTYzBfhCVGvpump",
+    "fomo": "https://fomo.family/tokens/solana/9yYFFKHiHmcYJdr299o8eJo79s7dLFTYzBfhCVGvpump",
+    "axiom": "https://axiom.trade/t/9yYFFKHiHmcYJdr299o8eJo79s7dLFTYzBfhCVGvpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=9yYFFKHiHmcYJdr299o8eJo79s7dLFTYzBfhCVGvpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24HODLDAYS&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=HODLDAYS"
+   },
+   "top10Pct": 23.85,
+   "clusterPct": 4.16,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 7,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "BGFAVXjoHYNC7xYrfRwVi7u7r9KtPZjYzZeNEMjF1WvT",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/BGFAVXjoHYNC7xYrfRwVi7u7r9KtPZjYzZeNEMjF1WvT",
+     "pumpfun": "https://pump.fun/profile/BGFAVXjoHYNC7xYrfRwVi7u7r9KtPZjYzZeNEMjF1WvT"
+    },
+    "funder": "CCtjFBMdMLaCrnVfECB82F6Lh6HTwnLMq2K1Y5q6qbJ3",
+    "firstTs": 1794525874,
+    "maxTxDay": 10,
+    "devTxCount": 11,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 10.03,
+    "maxSingleHolderPct": 4.16,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "intense-tan-badger",
+      "size": 7,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     4.2,
+     4.2,
+     3.5,
+     2.7,
+     2.4
+    ],
+    "top5Pct": 17.0,
+    "count": 838,
+    "whalePct": 17.0,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 4.16
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 100,
+    "botN": "7/7",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 14,
+    "freshN": "1/7"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 10290,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 8.67,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 24.3
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "100% bot-like top holders"
+    ],
+    "warns": [
+     "7 insider wallets (rugcheck graph)"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 8.7
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 29,
+   "scoreCapped": false,
+   "score": 29,
+   "findings": [
+    [
+     "red",
+     "100% bot-like holders (7/7 of top holders)"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1794533432,
+    "mc": 37224
+   },
+   "odds": {
+    "n": 231,
+    "x2": 32,
+    "rug": 58
+   },
+   "signalAt": 1794534394
+  },
+  {
+   "symbol": "Helmiz",
+   "name": "Helmiz",
+   "chain": "solana",
+   "mint": "478PuXdVMyM8K23kPnprBguEHYER8G4LBjcXWbPTpump",
+   "dex": "pumpswap",
+   "pair": "HPc6rBjtHaWdNAKeBTVButCfrtKPDDApRVMTZUfTUHfv",
+   "mcap": 30635,
+   "liq": 12527.59,
+   "vol": 315983.64,
+   "window": "h1",
+   "buys": 3952,
+   "sells": 2925,
+   "ch5m": 15.92,
+   "ch1h": -6.84,
+   "ageH": 0.77,
+   "description": "Helmiz is an alien from the Moon who wrecked his UFO on Starlink 34343. Now he\u2019s stuck on Earth, fixing his ship and figuring out life here.",
+   "ctoProfile": false,
+   "volLiq": 25.2,
+   "baseScore": 66,
+   "liqPctMc": 40.9,
+   "ch24h": -6.84,
+   "narratives": [
+    "Meme culture"
+   ],
+   "estFeesSol": 48.5,
+   "priceUsd": 3.159e-05,
+   "socials": [
+    "https://x.com/helmiz_fun"
+   ],
+   "websites": [
+    "https://helmiz.fun/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/hpc6rbjthawdnakebtvbutcfrtkpddaprvmtzuftuhfv",
+    "pumpfun": "https://pump.fun/coin/478PuXdVMyM8K23kPnprBguEHYER8G4LBjcXWbPTpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=478PuXdVMyM8K23kPnprBguEHYER8G4LBjcXWbPTpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/478PuXdVMyM8K23kPnprBguEHYER8G4LBjcXWbPTpump",
+    "fomo": "https://fomo.family/tokens/solana/478PuXdVMyM8K23kPnprBguEHYER8G4LBjcXWbPTpump",
+    "axiom": "https://axiom.trade/t/478PuXdVMyM8K23kPnprBguEHYER8G4LBjcXWbPTpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=478PuXdVMyM8K23kPnprBguEHYER8G4LBjcXWbPTpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24Helmiz&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=Helmiz"
+   },
+   "top10Pct": 17.62,
+   "clusterPct": 1.5,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 6,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "FnbZsCS74E7wPjxdNZaU2SmopdRU9CjUhsEMAaYN1tcN",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 1,
+    "priorMigrated": 0,
+    "priorDead": 1,
+    "bestPriorMcap": 3496.0,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/FnbZsCS74E7wPjxdNZaU2SmopdRU9CjUhsEMAaYN1tcN",
+     "pumpfun": "https://pump.fun/profile/FnbZsCS74E7wPjxdNZaU2SmopdRU9CjUhsEMAaYN1tcN"
+    },
+    "funder": null,
+    "firstTs": null,
+    "maxTxDay": 133,
+    "devTxCount": 3000,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 48.5,
+    "maxSingleHolderPct": 2.58,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "sad-taupe-worm",
+      "size": 6,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     2.6,
+     2.2,
+     2.0,
+     1.8,
+     1.7
+    ],
+    "top5Pct": 10.2,
+    "count": 1360,
+    "whalePct": 6.8,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 1.5
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 86,
+    "botN": "6/7",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 0,
+    "freshN": "0/7"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 12100,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 2.48,
+    "sniper": 0.0,
+    "bundler": 0.75,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 18.37
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "86% bot-like top holders"
+    ],
+    "warns": [
+     "6 insider wallets (rugcheck graph)"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.8,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 2.5
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 56,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "86% bot-like holders (6/7 of top holders)"
+    ],
+    [
+     "amber",
+     "volume 25.2x liquidity, possibly inflated"
+    ]
+   ],
+   "chartAth": {
+    "price": 0.00010468955711167483,
+    "mc": 101525,
+    "t": 1794516300,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1794517232,
+    "mc": 47065
+   },
+   "odds": {
+    "n": 230,
+    "x2": 33,
+    "rug": 59
+   },
+   "signalAt": 1794519078
+  },
+  {
    "symbol": "WOULD",
    "name": "WOULD",
    "chain": "solana",
@@ -23926,6 +24319,83 @@
   }
  ],
  "journal": [
+  {
+   "mint": "CQ8zNLYwMEAVVBHEswusZrsUraCvc7HjiBPwgTbRpump",
+   "symbol": "BOXCAT",
+   "chain": "solana",
+   "t0": 1794339071,
+   "price0": 7.856e-05,
+   "mcap0": 78474,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/7vcrvyjxtx2mddpy67ie7czjcqxtea28eivuy2ufy9d8",
+   "maxPrice": 0.0003006,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 0.0001469,
+    "pct": 87.0,
+    "maxX": 3.03
+   },
+   "h24": {
+    "price": 7.545e-05,
+    "pct": -4.0,
+    "maxX": 3.83
+   },
+   "hit2x": true,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1310,
+    "-1004348482526": 2756
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.2,
+     "bundler": 0.3,
+     "insider": 0.0,
+     "dev": 0.1,
+     "cluster": 4.5
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 114163,
+   "athT": 1794339600,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1794939429,
+    "pctMax": 100,
+    "liq": 5954.63,
+    "liqMax": 44619.82
+   },
+   "last": 7.545e-05,
+   "lastT": 1794426332,
+   "minPrice": 6.233e-05,
+   "lastPct": -4.0,
+   "milestones": {
+    "2": 1794342632
+   },
+   "maxSrc": "chart",
+   "athSrc": "chart",
+   "chartT": 1794360632,
+   "topMilestone": 2.0,
+   "topMilestoneT": 1794342632,
+   "lpEvents": {}
+  },
   {
    "mint": "Ho7iohoM6UN96yoxzBNzz9aXZpNW3AyUVuEmBdAQpump",
    "symbol": "PPP",
