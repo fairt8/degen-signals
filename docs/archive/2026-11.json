@@ -24320,6 +24320,85 @@
  ],
  "journal": [
   {
+   "mint": "6bFAqDnEQhwiZaoT4VFbwAGfFtg23DrB3bNKjPFji2QU",
+   "symbol": "BABYMINHAO",
+   "chain": "solana",
+   "t0": 1794362472,
+   "price0": 4.477e-05,
+   "mcap0": 44772,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/5pyde3jewwrtwvojzitrmhtq2omc7bdmvnhz4pcpgrwd",
+   "maxPrice": 0.00027432810854565186,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 7.9e-05,
+    "pct": 76.5,
+    "maxX": 1.82
+   },
+   "h24": {
+    "price": 1.462e-05,
+    "pct": -67.3,
+    "maxX": 6.13
+   },
+   "hit2x": true,
+   "hit5x": true,
+   "msgId": {
+    "1318404489": 1324,
+    "-1004348482526": 2770
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "86% bot-like top holders",
+     "1916 insider wallets (rugcheck graph)",
+     "mint+freeze revoked",
+     "LP locked"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 3.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 2.9
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 802815,
+   "athT": 1794360600,
+   "lp": {
+    "status": "locked",
+    "label": "\ud83d\udd12 Locked 100%",
+    "pct": 100,
+    "unlock": null,
+    "t": 1794965434,
+    "pctMax": 100.0,
+    "liq": 14241.41,
+    "liqMax": 73829.01
+   },
+   "last": 1.462e-05,
+   "lastT": 1794449748,
+   "maxSrc": "chart",
+   "athSrc": "chart",
+   "chartT": 1794379532,
+   "minPrice": 1.416e-05,
+   "lastPct": -67.3,
+   "milestones": {
+    "2": 1794368732,
+    "5": 1794371432
+   },
+   "lpEvents": {},
+   "topMilestone": 5.0,
+   "topMilestoneT": 1794371432
+  },
+  {
    "mint": "2hyMwC4c11L32VsJwWznCmvfERBhaz19CFpGQyHMpump",
    "symbol": "ZEN",
    "chain": "solana",
