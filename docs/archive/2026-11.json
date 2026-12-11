@@ -3,6 +3,207 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "CHARITY",
+   "name": "Charity",
+   "chain": "solana",
+   "mint": "G9E8zzhdqCGpGqrHSgL2CKW1MuAbCVTQPFUhFk72pump",
+   "dex": "pumpswap",
+   "pair": "CW8CJreAf2iXMfkzsQy1FoRLrsnG4wwPk7e1j1M8KBSz",
+   "mcap": 30152,
+   "liq": 12096.68,
+   "vol": 168879.74,
+   "window": "h1",
+   "buys": 2933,
+   "sells": 2201,
+   "ch5m": 13.47,
+   "ch1h": -2.7,
+   "ageH": 0.71,
+   "description": "Trade one token.",
+   "ctoProfile": false,
+   "volLiq": 14.0,
+   "baseScore": 65,
+   "liqPctMc": 40.1,
+   "ch24h": -2.7,
+   "narratives": [],
+   "estFeesSol": 26.22,
+   "priceUsd": 3.137e-05,
+   "socials": [
+    "https://x.com/XCharityFamily"
+   ],
+   "websites": [
+    "https://charity.family"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/cw8cjreaf2ixmfkzsqy1forlrsng4wwpk7e1j1m8kbsz",
+    "pumpfun": "https://pump.fun/coin/G9E8zzhdqCGpGqrHSgL2CKW1MuAbCVTQPFUhFk72pump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=G9E8zzhdqCGpGqrHSgL2CKW1MuAbCVTQPFUhFk72pump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/G9E8zzhdqCGpGqrHSgL2CKW1MuAbCVTQPFUhFk72pump",
+    "fomo": "https://fomo.family/tokens/solana/G9E8zzhdqCGpGqrHSgL2CKW1MuAbCVTQPFUhFk72pump",
+    "axiom": "https://axiom.trade/t/G9E8zzhdqCGpGqrHSgL2CKW1MuAbCVTQPFUhFk72pump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=G9E8zzhdqCGpGqrHSgL2CKW1MuAbCVTQPFUhFk72pump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24CHARITY&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=CHARITY"
+   },
+   "top10Pct": 24.27,
+   "clusterPct": 10.41,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 14,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "AmzPkcLo1YL3e1XyDLZbLEqLLBKGy7JtGnXs2ykJZN8b",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/AmzPkcLo1YL3e1XyDLZbLEqLLBKGy7JtGnXs2ykJZN8b",
+     "pumpfun": "https://pump.fun/profile/AmzPkcLo1YL3e1XyDLZbLEqLLBKGy7JtGnXs2ykJZN8b"
+    },
+    "funder": "Hufy2kTe3sji5mbcttVhmkbWFyyKbHuHd9V8qQpWT4dw",
+    "firstTs": 1794534998,
+    "maxTxDay": 1591,
+    "devTxCount": 1591,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 26.22,
+    "maxSingleHolderPct": 3.57,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "lively-ebony-sloth",
+      "size": 4,
+      "type": "transfer"
+     },
+     {
+      "id": "kind-champagne-newt",
+      "size": 10,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 1
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.6,
+     3.1,
+     3.0,
+     2.5,
+     2.4
+    ],
+    "top5Pct": 14.6,
+    "count": 951,
+    "whalePct": 18.9,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 10.41
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 89,
+    "botN": "8/9",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 11,
+    "freshN": "1/9"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 11740,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 0.0,
+    "sniper": 0.09,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 21.08
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "89% bot-like top holders"
+    ],
+    "warns": [
+     "14 insider wallets (rugcheck graph)"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.1,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 0.0
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 55,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "89% bot-like holders (8/9 of top holders)"
+    ]
+   ],
+   "chartAth": {
+    "price": 5.225965945984539e-05,
+    "mc": 50231,
+    "t": 1794535800,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1794535232,
+    "mc": 22829.03
+   },
+   "odds": {
+    "n": 231,
+    "x2": 32,
+    "rug": 59
+   },
+   "signalAt": 1794537978
+  },
+  {
    "symbol": "HODLDAYS",
    "name": "HODLDAYS",
    "chain": "solana",
