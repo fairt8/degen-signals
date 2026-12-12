@@ -25520,6 +25520,82 @@
  ],
  "journal": [
   {
+   "mint": "7TmeeJxBF3PFsbgzuy23XpWJzQsqVXjvgLTb8S2zpump",
+   "symbol": "POPVAX",
+   "chain": "solana",
+   "t0": 1794458812,
+   "price0": 2.982e-05,
+   "mcap0": 28683,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/47jgmbx897vdorkuetgjqzef9dxx8ggrkxbdom3sk9ai",
+   "maxPrice": 3.5673808134071566e-05,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 1.835e-05,
+    "pct": -38.5,
+    "maxX": 1.01
+   },
+   "h24": {
+    "price": 2.464e-06,
+    "pct": -91.7,
+    "maxX": 1.2
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1408,
+    "-1004348482526": 2854
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "12 insider wallets (rugcheck graph)",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.1,
+     "bundler": 0.1,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 8.4
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 134259,
+   "athT": 1794455400,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795059034,
+    "pctMax": 100,
+    "liq": 1692.61,
+    "liqMax": 12188.88
+   },
+   "last": 2.464e-06,
+   "lastT": 1794546126,
+   "maxSrc": "chart",
+   "athSrc": "chart",
+   "chartT": 1794486632,
+   "minPrice": 2.464e-06,
+   "lastPct": -91.7,
+   "milestones": {},
+   "lpEvents": {
+    "unlocked": 1794554141
+   }
+  },
+  {
    "mint": "Dkp7yCs1CUbAUwWekUwQaqEhNiNsY15N76D1jdtEpump",
    "symbol": "GABOON",
    "chain": "solana",
