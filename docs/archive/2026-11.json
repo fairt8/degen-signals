@@ -3,6 +3,189 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "COINSIDE",
+   "name": "CoinSide",
+   "chain": "solana",
+   "mint": "7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+   "dex": "pumpswap",
+   "pair": "ofgnWTjkcfHpdydQoNUmoc5bXhcEzavRxq6HRUjjSBj",
+   "mcap": 50859,
+   "liq": 18367.35,
+   "vol": 119022.27,
+   "window": "h1",
+   "buys": 1968,
+   "sells": 1551,
+   "ch5m": 44.08,
+   "ch1h": 3.05,
+   "ageH": 0.28,
+   "description": "The GTA crypto app, in real life. Every pumpfun coin paired with Take-Two (TTWO) on Solana, in one terminal.",
+   "ctoProfile": false,
+   "volLiq": 6.5,
+   "baseScore": 57,
+   "liqPctMc": 36.1,
+   "ch24h": 3.05,
+   "narratives": [],
+   "estFeesSol": null,
+   "priceUsd": 5.093e-05,
+   "socials": [
+    "https://x.com/CoinSideGta"
+   ],
+   "websites": [
+    "https://coinside.live/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/ofgnwtjkcfhpdydqonumoc5bxhcezavrxq6hrujjsbj",
+    "pumpfun": "https://pump.fun/coin/7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+    "fomo": "https://fomo.family/tokens/solana/7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+    "axiom": "https://axiom.trade/t/7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24COINSIDE&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=COINSIDE"
+   },
+   "top10Pct": 17.2,
+   "clusterPct": 0,
+   "clusterSource": "rugcheck_insiders",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 0,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "HbQFa4thXu56qEiYKcYKguzoSzpEdxWaGcx1B1xi8xCP",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/HbQFa4thXu56qEiYKcYKguzoSzpEdxWaGcx1B1xi8xCP",
+     "pumpfun": "https://pump.fun/profile/HbQFa4thXu56qEiYKcYKguzoSzpEdxWaGcx1B1xi8xCP"
+    },
+    "funder": "BjTsXoyKiwZxef9adFqYWYkNAxsVRraw3MMZCHjTeYt6",
+    "firstTs": 1794616372,
+    "maxTxDay": 12,
+    "devTxCount": 12,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": null,
+    "maxSingleHolderPct": 3.51,
+    "freshWallets": 0,
+    "insiderNetworks": []
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 1
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.5,
+     2.3,
+     2.1,
+     1.9,
+     1.7
+    ],
+    "top5Pct": 11.6,
+    "count": 1149,
+    "whalePct": 7.9,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 0
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 100,
+    "botN": "6/6",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 17,
+    "freshN": "1/6"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 16806,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 1.18,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 1.05,
+    "insider": 0.0,
+    "top10": 18.15
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "100% bot-like top holders"
+    ],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 1.1,
+     "cluster": 1.2
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 47,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "100% bot-like holders (6/6 of top holders)"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1794618032,
+    "mc": 14288.6
+   },
+   "odds": {
+    "n": 243,
+    "x2": 33,
+    "rug": 58
+   },
+   "signalAt": 1794619898
+  },
+  {
    "symbol": "BC",
    "name": "Breadcoin",
    "chain": "solana",
@@ -26542,6 +26725,76 @@
   }
  ],
  "journal": [
+  {
+   "mint": "7S5t7eZqrfef2dGjTLBGDDYE57Secf1rJS7fM3Vzpump",
+   "symbol": "COINSIDE",
+   "chain": "solana",
+   "t0": 1794619882,
+   "price0": 5.093e-05,
+   "mcap0": 50859,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/ofgnwtjkcfhpdydqonumoc5bxhcezavrxq6hrujjsbj",
+   "maxPrice": 5.093e-05,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 1.665e-05,
+    "pct": -67.3,
+    "maxX": 1.0
+   },
+   "h24": {
+    "price": 3.766e-06,
+    "pct": -92.6,
+    "maxX": 1.0
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1566,
+    "-1004348482526": 3012
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 1.1,
+     "cluster": 1.2
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": null,
+   "athT": null,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795223736,
+    "pctMax": 100,
+    "liq": 2338.35,
+    "liqMax": 18367.35
+   },
+   "last": 3.766e-06,
+   "lastT": 1794707132,
+   "minPrice": 3.766e-06,
+   "lastPct": -92.6,
+   "milestones": {},
+   "lpEvents": {}
+  },
   {
    "mint": "FuURNNJKHYwENbbiJ7ENLhgogPGh87w9ggrArgDtSCH",
    "symbol": "SCH",
