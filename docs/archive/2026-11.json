@@ -3,6 +3,206 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "DOGCOIN",
+   "name": "DOGCOIN",
+   "chain": "solana",
+   "mint": "46sup1Mc1AdQPpikrdNLUjmzSgZcEYdV3pk8XPPXpump",
+   "dex": "pumpswap",
+   "pair": "9t43NZubCLRNURAQWRY9mnYqxGte9pA4bDq6B7ebeMAr",
+   "mcap": 69518,
+   "liq": 18702.78,
+   "vol": 259060.34,
+   "window": "h1",
+   "buys": 3540,
+   "sells": 2638,
+   "ch5m": 6.8,
+   "ch1h": 155,
+   "ageH": 0.79,
+   "description": "The Official DogCoin of Solana Breakpoint",
+   "ctoProfile": false,
+   "volLiq": 13.9,
+   "baseScore": 71,
+   "liqPctMc": 26.9,
+   "ch24h": 155,
+   "narratives": [
+    "Animals"
+   ],
+   "estFeesSol": 44.89,
+   "priceUsd": 7.3e-05,
+   "socials": [
+    "https://x.com/kentotorhiki/status/2121583947352273087?a=Vhg3pjuwrW9AE82HEIo&s=19"
+   ],
+   "websites": [
+    "https://solana.com/news/breakpoint-guide-part2"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/9t43nzubclrnuraqwry9mnyqxgte9pa4bdq6b7ebemar",
+    "pumpfun": "https://pump.fun/coin/46sup1Mc1AdQPpikrdNLUjmzSgZcEYdV3pk8XPPXpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=46sup1Mc1AdQPpikrdNLUjmzSgZcEYdV3pk8XPPXpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/46sup1Mc1AdQPpikrdNLUjmzSgZcEYdV3pk8XPPXpump",
+    "fomo": "https://fomo.family/tokens/solana/46sup1Mc1AdQPpikrdNLUjmzSgZcEYdV3pk8XPPXpump",
+    "axiom": "https://axiom.trade/t/46sup1Mc1AdQPpikrdNLUjmzSgZcEYdV3pk8XPPXpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=46sup1Mc1AdQPpikrdNLUjmzSgZcEYdV3pk8XPPXpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24DOGCOIN&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=DOGCOIN"
+   },
+   "top10Pct": 24.48,
+   "clusterPct": 0.09,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 4,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "7Y2btmm4K4MSeRKqKJky2hNuAy4nZVJPT2zFkPL1NHVY",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/7Y2btmm4K4MSeRKqKJky2hNuAy4nZVJPT2zFkPL1NHVY",
+     "pumpfun": "https://pump.fun/profile/7Y2btmm4K4MSeRKqKJky2hNuAy4nZVJPT2zFkPL1NHVY"
+    },
+    "funder": "AC5RDfQFmDS1deWZos921JfqscXdByf8BKHs5ACWjtW2",
+    "firstTs": 1741707659,
+    "maxTxDay": 30,
+    "devTxCount": 222,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 44.89,
+    "maxSingleHolderPct": 3.59,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "strong-zircon-pigeon",
+      "size": 4,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": false,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.6,
+     3.3,
+     2.9,
+     2.7,
+     2.3
+    ],
+    "top5Pct": 14.8,
+    "count": 1191,
+    "whalePct": 19.1,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 0.09
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 86,
+    "botN": "6/7",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 43,
+    "freshN": "3/7"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 17964,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 4.76,
+    "sniper": 0.0,
+    "bundler": 3.64,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 23.46
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "86% bot-like top holders"
+    ],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 3.6,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 4.8
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 61,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "86% bot-like holders (6/7 of top holders)"
+    ],
+    [
+     "amber",
+     "43% fresh wallets (first tx \u22647d before launch) (3/7 of top holders)"
+    ]
+   ],
+   "chartAth": {
+    "price": 0.00010096496498268576,
+    "mc": 96149,
+    "t": 1794684600,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1794686487,
+    "mc": 69518
+   },
+   "odds": {
+    "n": 253,
+    "x2": 33,
+    "rug": 58
+   },
+   "signalAt": 1794686496
+  },
+  {
    "symbol": "Angel",
    "name": "Sonny Angel",
    "chain": "solana",
@@ -28499,6 +28699,83 @@
   }
  ],
  "journal": [
+  {
+   "mint": "46sup1Mc1AdQPpikrdNLUjmzSgZcEYdV3pk8XPPXpump",
+   "symbol": "DOGCOIN",
+   "chain": "solana",
+   "t0": 1794686487,
+   "price0": 7.3e-05,
+   "mcap0": 69518,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/9t43nzubclrnuraqwry9mnyqxgte9pa4bdq6b7ebemar",
+   "maxPrice": 0.0001975510828486697,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 5.278e-05,
+    "pct": -27.7,
+    "maxX": 2.71
+   },
+   "h24": {
+    "price": 1.565e-05,
+    "pct": -78.6,
+    "maxX": 2.71
+   },
+   "hit2x": true,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1622,
+    "-1004348482526": 3068
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "86% bot-like top holders",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 3.6,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 4.8
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 188263,
+   "athT": 1794687900,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795290389,
+    "pctMax": 100,
+    "liq": 3584.45,
+    "liqMax": 19223.08
+   },
+   "last": 1.565e-05,
+   "lastT": 1794773732,
+   "athSrc": "chart",
+   "chartT": 1794720632,
+   "minPrice": 1.398e-05,
+   "lastPct": -78.6,
+   "milestones": {
+    "2": 1794688232
+   },
+   "topMilestone": 2.0,
+   "topMilestoneT": 1794688232,
+   "maxSrc": "chart",
+   "lpEvents": {}
+  },
   {
    "mint": "5bzT7x5nYZx3grnRaL6cDRQuSKxEWDVwh2WUxd91pump",
    "symbol": "Angel",
