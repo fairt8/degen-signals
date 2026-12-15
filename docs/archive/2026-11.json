@@ -3,6 +3,193 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "FRANK",
+   "name": "frank",
+   "chain": "solana",
+   "mint": "52s4znkZ8Z6MSxMxNbssRedvEHUase3KSiLqKpzpump",
+   "dex": "pumpswap",
+   "pair": "CSVnJkDEQA6oNrJou6FJ98Cb9RFfTMpfdGzVC8GLWiMX",
+   "mcap": 73843,
+   "liq": 18835.24,
+   "vol": 290603.38,
+   "window": "h1",
+   "buys": 5214,
+   "sells": 4097,
+   "ch5m": 9.71,
+   "ch1h": 147,
+   "ageH": 0.33,
+   "description": "all fees will be donated to Polar Bears International",
+   "ctoProfile": false,
+   "volLiq": 15.4,
+   "baseScore": 60,
+   "liqPctMc": 25.5,
+   "ch24h": 147,
+   "narratives": [],
+   "estFeesSol": 50.52,
+   "priceUsd": 7.384e-05,
+   "socials": [
+    "https://x.com/frankpolarwtf"
+   ],
+   "websites": [
+    "https://frankpolar.wtf/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/csvnjkdeqa6onrjou6fj98cb9rfftmpfdgzvc8glwimx",
+    "pumpfun": "https://pump.fun/coin/52s4znkZ8Z6MSxMxNbssRedvEHUase3KSiLqKpzpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=52s4znkZ8Z6MSxMxNbssRedvEHUase3KSiLqKpzpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/52s4znkZ8Z6MSxMxNbssRedvEHUase3KSiLqKpzpump",
+    "fomo": "https://fomo.family/tokens/solana/52s4znkZ8Z6MSxMxNbssRedvEHUase3KSiLqKpzpump",
+    "axiom": "https://axiom.trade/t/52s4znkZ8Z6MSxMxNbssRedvEHUase3KSiLqKpzpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=52s4znkZ8Z6MSxMxNbssRedvEHUase3KSiLqKpzpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24FRANK&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=FRANK"
+   },
+   "top10Pct": 18.32,
+   "clusterPct": 0,
+   "clusterSource": "rugcheck_insiders",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 0,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "3yKvrvAp7j86DGrfSAztsgn42nA228KYzVAxC1MA8Jq9",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/3yKvrvAp7j86DGrfSAztsgn42nA228KYzVAxC1MA8Jq9",
+     "pumpfun": "https://pump.fun/profile/3yKvrvAp7j86DGrfSAztsgn42nA228KYzVAxC1MA8Jq9"
+    },
+    "funder": null,
+    "firstTs": 1794775194,
+    "maxTxDay": 78,
+    "devTxCount": 78,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 50.52,
+    "maxSingleHolderPct": 2.63,
+    "freshWallets": 0,
+    "insiderNetworks": []
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     2.6,
+     2.6,
+     2.6,
+     2.1,
+     1.8
+    ],
+    "top5Pct": 11.7,
+    "count": 1684,
+    "whalePct": 9.9,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 0
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 100,
+    "botN": "8/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 50,
+    "freshN": "4/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 18573,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 6.56,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 0.0
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "100% bot-like top holders"
+    ],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 6.6
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 50,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "100% bot-like holders (8/8 of top holders)"
+    ],
+    [
+     "red",
+     "50% fresh wallets (first tx \u22647d before launch) (4/8 of top holders)"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1794775532,
+    "mc": 31166
+   },
+   "odds": {
+    "n": 262,
+    "x2": 34,
+    "rug": 58
+   },
+   "signalAt": 1794776529
+  },
+  {
    "symbol": "YIELD",
    "name": "Yield",
    "chain": "solana",
@@ -30342,6 +30529,78 @@
   }
  ],
  "journal": [
+  {
+   "mint": "52s4znkZ8Z6MSxMxNbssRedvEHUase3KSiLqKpzpump",
+   "symbol": "FRANK",
+   "chain": "solana",
+   "t0": 1794776482,
+   "price0": 7.384e-05,
+   "mcap0": 73843,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/csvnjkdeqa6onrjou6fj98cb9rfftmpfdgzvc8glwimx",
+   "maxPrice": 7.894067419379983e-05,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 1.516e-05,
+    "pct": -79.5,
+    "maxX": 1.07
+   },
+   "h24": {
+    "price": 2.699e-06,
+    "pct": -96.3,
+    "maxX": 1.07
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1702,
+    "-1004348482526": 3148
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 6.6
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": null,
+   "athT": null,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795378539,
+    "pctMax": 100,
+    "liq": 1817.39,
+    "liqMax": 18835.24
+   },
+   "last": 2.699e-06,
+   "lastT": 1794863732,
+   "minPrice": 2.497e-06,
+   "lastPct": -96.3,
+   "milestones": {},
+   "maxSrc": "chart",
+   "chartT": 1794822332,
+   "lpEvents": {}
+  },
   {
    "mint": "5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
    "symbol": "YIELD",
