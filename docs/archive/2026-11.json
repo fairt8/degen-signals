@@ -3,6 +3,209 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "YIELD",
+   "name": "Yield",
+   "chain": "solana",
+   "mint": "5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+   "dex": "pumpswap",
+   "pair": "FipXdywAvW7WQmuLzFeyJSRmdK8WzeRpc9ooKqeDyZQk",
+   "mcap": 39124,
+   "liq": 12986.13,
+   "vol": 117081.56,
+   "window": "h1",
+   "buys": 2412,
+   "sells": 1793,
+   "ch5m": 35.31,
+   "ch1h": 34.64,
+   "ageH": 0.49,
+   "description": "Yield is a holder-first token launchpad on Solana that deploys through Pump fun and pays USDC rewards to long-term holders every 10 minutes.",
+   "ctoProfile": false,
+   "volLiq": 9.0,
+   "baseScore": 60,
+   "liqPctMc": 33.2,
+   "ch24h": 34.64,
+   "narratives": [],
+   "estFeesSol": 20.52,
+   "priceUsd": 3.915e-05,
+   "socials": [
+    "https://x.com/yieldpad_"
+   ],
+   "websites": [
+    "https://www.yield-pad.fun"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/fipxdywavw7wqmulzfeyjsrmdk8wzerpc9ookqedyzqk",
+    "pumpfun": "https://pump.fun/coin/5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+    "fomo": "https://fomo.family/tokens/solana/5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+    "axiom": "https://axiom.trade/t/5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24YIELD&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=YIELD"
+   },
+   "top10Pct": 23.55,
+   "clusterPct": 11.15,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 29,
+    "transferFeePct": 0,
+    "graphInsiders": 11,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "2ZRGEEQ7nUzYguN4wu76TrH5bB2vJMnYnb1rpamNHVis",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [
+     "Copycat token"
+    ],
+    "links": {
+     "solscan": "https://solscan.io/account/2ZRGEEQ7nUzYguN4wu76TrH5bB2vJMnYnb1rpamNHVis",
+     "pumpfun": "https://pump.fun/profile/2ZRGEEQ7nUzYguN4wu76TrH5bB2vJMnYnb1rpamNHVis"
+    },
+    "funder": "8DS2pqspcQkTBmnkSqbXHsUH3fvwwJfM1mG9brPpzMDD",
+    "firstTs": 1794763411,
+    "maxTxDay": 398,
+    "devTxCount": 398,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 20.52,
+    "maxSingleHolderPct": 6.03,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "strong-mahogany-kiwi",
+      "size": 7,
+      "type": "transfer"
+     },
+     {
+      "id": "peaceful-brick-lion",
+      "size": 4,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     6.0,
+     3.0,
+     2.8,
+     2.6,
+     2.1
+    ],
+    "top5Pct": 16.6,
+    "count": 1171,
+    "whalePct": 16.6,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 11.15
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 71,
+    "botN": "5/7",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 29,
+    "freshN": "2/7"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 12189,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 15.0,
+    "sniper": 0.04,
+    "bundler": 4.55,
+    "dev": 0.02,
+    "insider": 0.0,
+    "top10": 23.17
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "71% bot-like top holders"
+    ],
+    "warns": [
+     "11 insider wallets (rugcheck graph)"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 4.5,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 15.0
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 50,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "71% bot-like holders (5/7 of top holders)"
+    ]
+   ],
+   "chartAth": {
+    "price": 5.342507995655128e-05,
+    "mc": 53390,
+    "t": 1794764100,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1794764733,
+    "mc": 30069
+   },
+   "odds": {
+    "n": 261,
+    "x2": 34,
+    "rug": 58
+   },
+   "signalAt": 1794765781
+  },
+  {
    "symbol": "Nyajira",
    "name": "\u30cb\u30e3\u30b8\u30e9",
    "chain": "solana",
@@ -30139,6 +30342,79 @@
   }
  ],
  "journal": [
+  {
+   "mint": "5Aj4qvLbvvnwokyNeHGWAFfgiRcpH8KodD1jLACqrYzf",
+   "symbol": "YIELD",
+   "chain": "solana",
+   "t0": 1794765708,
+   "price0": 3.915e-05,
+   "mcap0": 39124,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/fipxdywavw7wqmulzfeyjsrmdk8wzerpc9ookqedyzqk",
+   "maxPrice": 3.915e-05,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 3.462e-06,
+    "pct": -91.2,
+    "maxX": 1.0
+   },
+   "h24": {
+    "price": 1.707e-06,
+    "pct": -95.6,
+    "maxX": 1.0
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1692,
+    "-1004348482526": 3138
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "71% bot-like top holders",
+     "11 insider wallets (rugcheck graph)",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 4.5,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 15.0
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 53390,
+   "athT": 1794764100,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795367803,
+    "pctMax": 100,
+    "liq": null,
+    "liqMax": 12986.13
+   },
+   "last": 1.707e-06,
+   "lastT": 1794852932,
+   "athSrc": "chart",
+   "chartT": 1794794432,
+   "minPrice": 1.691e-06,
+   "lastPct": -95.6,
+   "milestones": {},
+   "lpEvents": {}
+  },
   {
    "mint": "8cWGfiHyKqxgLrLtkPt2NnLkSUV2JbcLBf4RN6Fapump",
    "symbol": "Nyajira",
