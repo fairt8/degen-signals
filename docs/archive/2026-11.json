@@ -3,6 +3,598 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "VI",
+   "name": "Vice Inu",
+   "chain": "solana",
+   "mint": "3yjHj9s9MukEHr7b7qhMiUfH5fSUz97Eb5J8SRjdpump",
+   "dex": "pumpswap",
+   "pair": "9JtizU4ZYak4jsGv5NJpo4qVnEpmTDhLbMVkv3NWP1WS",
+   "mcap": 56951,
+   "liq": 16064.41,
+   "vol": 86028.6,
+   "window": "h1",
+   "buys": 1395,
+   "sells": 1015,
+   "ch5m": 34.34,
+   "ch1h": 109,
+   "ageH": 0.68,
+   "description": "Vice Inu",
+   "ctoProfile": false,
+   "volLiq": 5.4,
+   "baseScore": 72,
+   "liqPctMc": 28.2,
+   "ch24h": 109,
+   "narratives": [
+    "Animals"
+   ],
+   "estFeesSol": 15.28,
+   "priceUsd": 5.896e-05,
+   "socials": [
+    "https://x.com/i/communities/2011801144150950315",
+    "https://t.me/viceinu_sol"
+   ],
+   "websites": [
+    "https://www.theviceinu.fun/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/9jtizu4zyak4jsgv5njpo4qvnepmtdhlbmvkv3nwp1ws",
+    "pumpfun": "https://pump.fun/coin/3yjHj9s9MukEHr7b7qhMiUfH5fSUz97Eb5J8SRjdpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=3yjHj9s9MukEHr7b7qhMiUfH5fSUz97Eb5J8SRjdpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/3yjHj9s9MukEHr7b7qhMiUfH5fSUz97Eb5J8SRjdpump",
+    "fomo": "https://fomo.family/tokens/solana/3yjHj9s9MukEHr7b7qhMiUfH5fSUz97Eb5J8SRjdpump",
+    "axiom": "https://axiom.trade/t/3yjHj9s9MukEHr7b7qhMiUfH5fSUz97Eb5J8SRjdpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=3yjHj9s9MukEHr7b7qhMiUfH5fSUz97Eb5J8SRjdpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24VI&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=VI"
+   },
+   "top10Pct": 17.41,
+   "clusterPct": 0.83,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 6,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "2pDPN4BiCeWt7LNEBEAYxxeTW8F5PJEstRuekABaY8FS",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/2pDPN4BiCeWt7LNEBEAYxxeTW8F5PJEstRuekABaY8FS",
+     "pumpfun": "https://pump.fun/profile/2pDPN4BiCeWt7LNEBEAYxxeTW8F5PJEstRuekABaY8FS"
+    },
+    "funder": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+    "firstTs": 1794835242,
+    "maxTxDay": 30,
+    "devTxCount": 30,
+    "funderSharedWithTopHolders": true
+   },
+   "devScore": -10,
+   "devNotes": [
+    "-10 dev funder linked to top holders"
+   ],
+   "extras": {
+    "estFeesSol": 15.28,
+    "maxSingleHolderPct": 2.72,
+    "freshWallets": 2,
+    "insiderNetworks": [
+     {
+      "id": "strong-chocolate-zebra",
+      "size": 6,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     2.7,
+     2.3,
+     2.1,
+     1.9,
+     1.9
+    ],
+    "top5Pct": 10.9,
+    "count": 834,
+    "whalePct": 7.1,
+    "insiderPct": 0,
+    "freshWallets": 2,
+    "clusterPct": 0.83
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 40,
+    "botN": "4/10",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 20,
+    "freshN": "2/10"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 15663,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 6.99,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 0.0
+   },
+   "safety": {
+    "status": "WARN",
+    "pass": true,
+    "fails": [],
+    "warns": [
+     "6 insider wallets (rugcheck graph)",
+     "dev funder linked to top holders"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 7.0
+    },
+    "scoreAdj": -3
+   },
+   "gmgnScore": -3,
+   "scoreUncapped": 59,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "40% bot-like holders (4/10 of top holders)"
+    ]
+   ],
+   "chartAth": {
+    "price": 5.874384585037092e-05,
+    "mc": 56742,
+    "t": 1794843600,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1794842168,
+    "mc": 39577
+   },
+   "odds": {
+    "n": 268,
+    "x2": 34,
+    "rug": 57
+   },
+   "signalAt": 1794843983
+  },
+  {
+   "symbol": "WATER",
+   "name": "Watercoin",
+   "chain": "solana",
+   "mint": "FV23gQJYmnqSZtEkVCzVAzwS5YmSQcp7UuYSLVepump",
+   "dex": "pumpswap",
+   "pair": "GMdF1CqPrEcKw2QLNDJptcwp5ydBi8nb5QoG4JXT1uAx",
+   "mcap": 52276,
+   "liq": 15393.05,
+   "vol": 140452.91,
+   "window": "h1",
+   "buys": 1993,
+   "sells": 1238,
+   "ch5m": 27.96,
+   "ch1h": 81.63,
+   "ageH": 0.3,
+   "description": "We direct creator fees from Watercoin trades to WaterAid America Inc. through Donategg, with the goal of supporting clean water projects year-round. \ud83d\udca7",
+   "ctoProfile": false,
+   "volLiq": 9.1,
+   "baseScore": 69,
+   "liqPctMc": 29.4,
+   "ch24h": 81.63,
+   "narratives": [
+    "Political"
+   ],
+   "estFeesSol": 24.63,
+   "priceUsd": 5.232e-05,
+   "socials": [
+    "https://x.com/watercoinpf_"
+   ],
+   "websites": [
+    "https://www.thewatercoin.site/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/gmdf1cqpreckw2qlndjptcwp5ydbi8nb5qog4jxt1uax",
+    "pumpfun": "https://pump.fun/coin/FV23gQJYmnqSZtEkVCzVAzwS5YmSQcp7UuYSLVepump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=FV23gQJYmnqSZtEkVCzVAzwS5YmSQcp7UuYSLVepump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/FV23gQJYmnqSZtEkVCzVAzwS5YmSQcp7UuYSLVepump",
+    "fomo": "https://fomo.family/tokens/solana/FV23gQJYmnqSZtEkVCzVAzwS5YmSQcp7UuYSLVepump",
+    "axiom": "https://axiom.trade/t/FV23gQJYmnqSZtEkVCzVAzwS5YmSQcp7UuYSLVepump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=FV23gQJYmnqSZtEkVCzVAzwS5YmSQcp7UuYSLVepump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24WATER&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=WATER"
+   },
+   "top10Pct": 21.81,
+   "clusterPct": 0,
+   "clusterSource": "rugcheck_insiders",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 0,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "6dKruNamxK9kbLpcBwEhwaTAFEYthGrCssWxVxxy7LZx",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/6dKruNamxK9kbLpcBwEhwaTAFEYthGrCssWxVxxy7LZx",
+     "pumpfun": "https://pump.fun/profile/6dKruNamxK9kbLpcBwEhwaTAFEYthGrCssWxVxxy7LZx"
+    },
+    "funder": "6PX4xuN4TLPCL2GqtUZf2Q6iTjwfGbc9vcK33sinN3wP",
+    "firstTs": 1794838329,
+    "maxTxDay": 9,
+    "devTxCount": 9,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 24.63,
+    "maxSingleHolderPct": 2.99,
+    "freshWallets": 0,
+    "insiderNetworks": []
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.0,
+     2.5,
+     2.4,
+     2.4,
+     2.2
+    ],
+    "top5Pct": 12.5,
+    "count": 548,
+    "whalePct": 16.6,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 0
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 100,
+    "botN": "8/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 0,
+    "freshN": "0/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 15661,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 13.37,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 0.0
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "100% bot-like top holders"
+    ],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 13.4
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 59,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "100% bot-like holders (8/8 of top holders)"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1794839483,
+    "mc": 52276
+   },
+   "odds": {
+    "n": 267,
+    "x2": 34,
+    "rug": 57
+   },
+   "signalAt": 1794839494
+  },
+  {
+   "symbol": "DOUG",
+   "name": "Doug The Frog",
+   "chain": "solana",
+   "mint": "CRKqYn9bnEZaXK6K2uk627szTFjait52RXeY6CEnpump",
+   "dex": "pumpswap",
+   "pair": "Ga58t1tbqkDveBhHRDmoKXHNEKTYXTNMJMg4A6pf4PQk",
+   "mcap": 145695,
+   "liq": 32917.71,
+   "vol": 169473.96,
+   "window": "h1",
+   "buys": 2091,
+   "sells": 1523,
+   "ch5m": 19.66,
+   "ch1h": 67.8,
+   "ageH": 1.44,
+   "description": "Doug the official GTA VI Frog.",
+   "ctoProfile": false,
+   "volLiq": 8.2,
+   "baseScore": 74,
+   "liqPctMc": 22.6,
+   "ch24h": 224,
+   "narratives": [
+    "Animals"
+   ],
+   "estFeesSol": null,
+   "priceUsd": 0.0001512,
+   "socials": [
+    "https://x.com/SnoSolana/status/2122299329603903822"
+   ],
+   "websites": [
+    "https://www.rockstargames.com/VI"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/ga58t1tbqkdvebhhrdmokxhnektyxtnmjmg4a6pf4pqk",
+    "pumpfun": "https://pump.fun/coin/CRKqYn9bnEZaXK6K2uk627szTFjait52RXeY6CEnpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=CRKqYn9bnEZaXK6K2uk627szTFjait52RXeY6CEnpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/CRKqYn9bnEZaXK6K2uk627szTFjait52RXeY6CEnpump",
+    "fomo": "https://fomo.family/tokens/solana/CRKqYn9bnEZaXK6K2uk627szTFjait52RXeY6CEnpump",
+    "axiom": "https://axiom.trade/t/CRKqYn9bnEZaXK6K2uk627szTFjait52RXeY6CEnpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=CRKqYn9bnEZaXK6K2uk627szTFjait52RXeY6CEnpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24DOUG&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=DOUG"
+   },
+   "top10Pct": 23.86,
+   "clusterPct": 6.67,
+   "clusterSource": "rpc_common_funder",
+   "clusters": [
+    {
+     "funder": "HckQ93Xqjjo8mwt5pNPWvyCTZXQZ858rvzmm7ZRrZg9t",
+     "wallets": [
+      "7tTWfSsAmHuiyWPAynVbYQe1oQg4DpYyAdjiwus2kn2S",
+      "3zUdUeq7Pe7aPF3bZYzH7cnNMU8pK89GfdRtdj9goot8",
+      "FcyNwbpS1zio6cfmcE1vVsQkW9mW9KtMiBCAbwHaxWzr"
+     ],
+     "pct": 6.67
+    }
+   ],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 6,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "5YqrVpQ3VkusV36Gjv3vxgEpRAjrZQgMZqhLbtu82E2d",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/5YqrVpQ3VkusV36Gjv3vxgEpRAjrZQgMZqhLbtu82E2d",
+     "pumpfun": "https://pump.fun/profile/5YqrVpQ3VkusV36Gjv3vxgEpRAjrZQgMZqhLbtu82E2d"
+    },
+    "funder": null,
+    "firstTs": 1794830594,
+    "maxTxDay": 724,
+    "devTxCount": 724,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": null,
+    "maxSingleHolderPct": 3.32,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "salty-carmine-condor",
+      "size": 6,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.3,
+     3.0,
+     2.8,
+     2.5,
+     2.3
+    ],
+    "top5Pct": 13.9,
+    "count": 1293,
+    "whalePct": 18.2,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 6.67
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 100,
+    "botN": "9/9",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 44,
+    "freshN": "4/9"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 34256,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 3.53,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 0.0
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "100% bot-like top holders"
+    ],
+    "warns": [
+     "6 insider wallets (rugcheck graph)"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 3.5
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 64,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "100% bot-like holders (9/9 of top holders)"
+    ],
+    [
+     "amber",
+     "44% fresh wallets (first tx \u22647d before launch) (4/9 of top holders)"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1794832285,
+    "mc": 35964.46
+   },
+   "odds": {
+    "n": 267,
+    "x2": 34,
+    "rug": 57
+   },
+   "signalAt": 1794837700
+  },
+  {
    "symbol": "GOSSIP",
    "name": "Solana Gossip",
    "chain": "solana",
@@ -31332,6 +31924,224 @@
   }
  ],
  "journal": [
+  {
+   "mint": "3yjHj9s9MukEHr7b7qhMiUfH5fSUz97Eb5J8SRjdpump",
+   "symbol": "VI",
+   "chain": "solana",
+   "t0": 1794843967,
+   "price0": 5.896e-05,
+   "mcap0": 56951,
+   "score": 40,
+   "devScore": -10,
+   "link": "https://dexscreener.com/solana/9jtizu4zyak4jsgv5njpo4qvnepmtdhlbmvkv3nwp1ws",
+   "maxPrice": 9.248e-05,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 5.395e-05,
+    "pct": -8.5,
+    "maxX": 1.4
+   },
+   "h24": {
+    "price": 5.277e-06,
+    "pct": -91.0,
+    "maxX": 1.57
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1739,
+    "-1004348482526": 3185
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "WARN",
+    "reasons": [
+     "6 insider wallets (rugcheck graph)",
+     "dev funder linked to top holders",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 7.0
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 79960,
+   "athT": 1794846600,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795447837,
+    "pctMax": 100,
+    "liq": 2062.49,
+    "liqMax": 19844.18
+   },
+   "last": 5.277e-06,
+   "lastT": 1794931232,
+   "athSrc": "chart",
+   "chartT": 1794866449,
+   "minPrice": 5.277e-06,
+   "lastPct": -91.0,
+   "milestones": {},
+   "maxSrc": "chart",
+   "lpEvents": {}
+  },
+  {
+   "mint": "FV23gQJYmnqSZtEkVCzVAzwS5YmSQcp7UuYSLVepump",
+   "symbol": "WATER",
+   "chain": "solana",
+   "t0": 1794839483,
+   "price0": 5.232e-05,
+   "mcap0": 52276,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/gmdf1cqpreckw2qlndjptcwp5ydbi8nb5qog4jxt1uax",
+   "maxPrice": 6.179939733109757e-05,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 4.019e-05,
+    "pct": -23.2,
+    "maxX": 1.18
+   },
+   "h24": {
+    "price": 9.343e-06,
+    "pct": -82.1,
+    "maxX": 1.18
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1736,
+    "-1004348482526": 3182
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 13.4
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 59425,
+   "athT": 1794839400,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795444237,
+    "pctMax": 100,
+    "liq": 1527.97,
+    "liqMax": 16678.28
+   },
+   "last": 9.343e-06,
+   "lastT": 1794926732,
+   "minPrice": 8.676e-06,
+   "lastPct": -82.1,
+   "milestones": {},
+   "maxSrc": "chart",
+   "chartT": 1794862832,
+   "lpEvents": {},
+   "athSrc": "chart"
+  },
+  {
+   "mint": "CRKqYn9bnEZaXK6K2uk627szTFjait52RXeY6CEnpump",
+   "symbol": "DOUG",
+   "chain": "solana",
+   "t0": 1794837686,
+   "price0": 0.0001512,
+   "mcap0": 145695,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/ga58t1tbqkdvebhhrdmokxhnektyxtnmjmg4a6pf4pqk",
+   "maxPrice": 0.0001818,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 0.0001122,
+    "pct": -25.8,
+    "maxX": 1.2
+   },
+   "h24": {
+    "price": 7.759e-05,
+    "pct": -48.7,
+    "maxX": 1.2
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1735,
+    "-1004348482526": 3181
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "6 insider wallets (rugcheck graph)",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 3.5
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": null,
+   "athT": null,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795440636,
+    "pctMax": 100,
+    "liq": 6828.3,
+    "liqMax": 32917.71
+   },
+   "last": 7.759e-05,
+   "lastT": 1794924932,
+   "minPrice": 7.118e-05,
+   "lastPct": -48.7,
+   "milestones": {},
+   "lpEvents": {}
+  },
   {
    "mint": "RDBH77f3ZvW6P7NVhV9CuZqrCXVTVoNRahbM9Ynpump",
    "symbol": "GOSSIP",
