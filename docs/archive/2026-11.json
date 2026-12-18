@@ -3,6 +3,193 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "PolyGTA",
+   "name": "PolyGTA",
+   "chain": "solana",
+   "mint": "7wkPPoNPfrp3qVZCAme7wEXd6XhwP3G6xxrWeu8GTA6",
+   "dex": "pumpswap",
+   "pair": "7mZL82zvAQACLia5pggFAx8MJn6v1DCv8aZqbTwENj6n",
+   "mcap": 45868,
+   "liq": 17848.48,
+   "vol": 57582.65,
+   "window": "h1",
+   "buys": 886,
+   "sells": 724,
+   "ch5m": 31.56,
+   "ch1h": 1.76,
+   "ageH": 0.66,
+   "description": "The first prediction market on live GTA VI streams. Watch, bet YES or NO, and AI settles it from the screen. $POLYGTA \u00b7 USDC \u00b7 Solana",
+   "ctoProfile": false,
+   "volLiq": 3.2,
+   "baseScore": 65,
+   "liqPctMc": 38.9,
+   "ch24h": 1.76,
+   "narratives": [
+    "AI / Agents"
+   ],
+   "estFeesSol": null,
+   "priceUsd": 4.797e-05,
+   "socials": [
+    "https://x.com/PolyGTA"
+   ],
+   "websites": [
+    "https://polygta.com/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/7mzl82zvaqaclia5pggfax8mjn6v1dcv8azqbtwenj6n",
+    "pumpfun": "https://pump.fun/coin/7wkPPoNPfrp3qVZCAme7wEXd6XhwP3G6xxrWeu8GTA6",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=7wkPPoNPfrp3qVZCAme7wEXd6XhwP3G6xxrWeu8GTA6&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/7wkPPoNPfrp3qVZCAme7wEXd6XhwP3G6xxrWeu8GTA6",
+    "fomo": "https://fomo.family/tokens/solana/7wkPPoNPfrp3qVZCAme7wEXd6XhwP3G6xxrWeu8GTA6",
+    "axiom": "https://axiom.trade/t/7wkPPoNPfrp3qVZCAme7wEXd6XhwP3G6xxrWeu8GTA6?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=7wkPPoNPfrp3qVZCAme7wEXd6XhwP3G6xxrWeu8GTA6",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24PolyGTA&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=PolyGTA"
+   },
+   "top10Pct": 14.22,
+   "clusterPct": 0,
+   "clusterSource": "rugcheck_insiders",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 0,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "Cm16k77TAevmEG4SfCwPjxtGeQzeUH8Gk8uKubozutWv",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/Cm16k77TAevmEG4SfCwPjxtGeQzeUH8Gk8uKubozutWv",
+     "pumpfun": "https://pump.fun/profile/Cm16k77TAevmEG4SfCwPjxtGeQzeUH8Gk8uKubozutWv"
+    },
+    "funder": "ADbBC5G5qw3HWUxFrGk9gjUtZ8itqefNrQTw3TVBGSad",
+    "firstTs": 1795036752,
+    "maxTxDay": 143,
+    "devTxCount": 143,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": null,
+    "maxSingleHolderPct": 2.37,
+    "freshWallets": 2,
+    "insiderNetworks": []
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     2.4,
+     2.2,
+     1.3,
+     1.2,
+     1.2
+    ],
+    "top5Pct": 8.4,
+    "count": 724,
+    "whalePct": 4.6,
+    "insiderPct": 0,
+    "freshWallets": 2,
+    "clusterPct": 0
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 44,
+    "botN": "4/9",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 44,
+    "freshN": "4/9"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 18153,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 6.18,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 16.7
+   },
+   "safety": {
+    "status": "PASS",
+    "pass": true,
+    "fails": [],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 6.2
+    },
+    "scoreAdj": 0
+   },
+   "gmgnScore": 0,
+   "scoreUncapped": 65,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "44% bot-like holders (4/9 of top holders)"
+    ],
+    [
+     "amber",
+     "44% fresh wallets (first tx \u22647d before launch) (4/9 of top holders)"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1795039232,
+    "mc": 31671.28
+   },
+   "odds": {
+    "n": 292,
+    "x2": 34,
+    "rug": 57
+   },
+   "signalAt": 1795042029
+  },
+  {
    "symbol": "LGTA6",
    "name": "Launch on GTA VI",
    "chain": "solana",
@@ -36440,6 +36627,75 @@
   }
  ],
  "journal": [
+  {
+   "mint": "7wkPPoNPfrp3qVZCAme7wEXd6XhwP3G6xxrWeu8GTA6",
+   "symbol": "PolyGTA",
+   "chain": "solana",
+   "t0": 1795042019,
+   "price0": 4.797e-05,
+   "mcap0": 45868,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/7mzl82zvaqaclia5pggfax8mjn6v1dcv8azqbtwenj6n",
+   "maxPrice": 5.212e-05,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 2.115e-05,
+    "pct": -55.9,
+    "maxX": 1.09
+   },
+   "h24": {
+    "price": 1.572e-05,
+    "pct": -67.2,
+    "maxX": 1.09
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1884,
+    "-1004348482526": 3330
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "PASS",
+    "reasons": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 6.2
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": null,
+   "athT": null,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795638637,
+    "pctMax": 100,
+    "liq": null,
+    "liqMax": 17848.48
+   },
+   "last": 1.572e-05,
+   "lastT": 1795129232,
+   "minPrice": 1.572e-05,
+   "lastPct": -67.2,
+   "milestones": {},
+   "lpEvents": {}
+  },
   {
    "mint": "pp6SutEifuohJtxBDduiuKja1SbBChg9ohrT7Ukpump",
    "symbol": "LGTA6",
