@@ -3,6 +3,204 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "FNDR",
+   "name": "Founder Official ",
+   "chain": "solana",
+   "mint": "64Uf4fkAWepSjBF8QKWdftHjtgKb2FG6gZsgmx6Fpump",
+   "dex": "pumpswap",
+   "pair": "E228rR6v99NTkHW19DoTdPCmrcL8rnnzTBVwz2VNkwww",
+   "mcap": 236653,
+   "liq": 38632.44,
+   "vol": 956392.97,
+   "window": "h1",
+   "buys": 10984,
+   "sells": 7502,
+   "ch5m": 2.19,
+   "ch1h": 77.02,
+   "ageH": 1.44,
+   "description": "The official exchange for GTA coins. Live charts, every trade, swaps from your own wallet.",
+   "ctoProfile": false,
+   "volLiq": 36.6,
+   "baseScore": 68,
+   "liqPctMc": 16.3,
+   "ch24h": 823,
+   "narratives": [],
+   "estFeesSol": 240.59,
+   "priceUsd": 0.0002439,
+   "socials": [
+    "https://x.com/foundergta6"
+   ],
+   "websites": [
+    "https://officialfounder.fun"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/e228rr6v99ntkhw19dotdpcmrcl8rnnztbvwz2vnkwww",
+    "pumpfun": "https://pump.fun/coin/64Uf4fkAWepSjBF8QKWdftHjtgKb2FG6gZsgmx6Fpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=64Uf4fkAWepSjBF8QKWdftHjtgKb2FG6gZsgmx6Fpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/64Uf4fkAWepSjBF8QKWdftHjtgKb2FG6gZsgmx6Fpump",
+    "fomo": "https://fomo.family/tokens/solana/64Uf4fkAWepSjBF8QKWdftHjtgKb2FG6gZsgmx6Fpump",
+    "axiom": "https://axiom.trade/t/64Uf4fkAWepSjBF8QKWdftHjtgKb2FG6gZsgmx6Fpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=64Uf4fkAWepSjBF8QKWdftHjtgKb2FG6gZsgmx6Fpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24FNDR&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=FNDR"
+   },
+   "top10Pct": 17.19,
+   "clusterPct": 2.05,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 4,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "5xLgjuQG6fEJuHkmvp5CmM3Rb6ax4HnWpWGCZW1Ev6gH",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/5xLgjuQG6fEJuHkmvp5CmM3Rb6ax4HnWpWGCZW1Ev6gH",
+     "pumpfun": "https://pump.fun/profile/5xLgjuQG6fEJuHkmvp5CmM3Rb6ax4HnWpWGCZW1Ev6gH"
+    },
+    "funder": null,
+    "firstTs": null,
+    "maxTxDay": 3000,
+    "devTxCount": 3000,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 240.59,
+    "maxSingleHolderPct": 2.42,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "obvious-burgundy-wolf",
+      "size": 4,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     2.4,
+     2.3,
+     2.0,
+     1.9,
+     1.7
+    ],
+    "top5Pct": 10.4,
+    "count": 4276,
+    "whalePct": 4.8,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 2.05
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 75,
+    "botN": "6/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 12,
+    "freshN": "1/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 32388,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 0.0,
+    "sniper": 0.27,
+    "bundler": 4.23,
+    "dev": 0.0,
+    "insider": 0.43,
+    "top10": 16.94
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "75% bot-like top holders"
+    ],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.3,
+     "bundler": 4.2,
+     "insider": 0.4,
+     "dev": 0.0,
+     "cluster": 0.0
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 58,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "75% bot-like holders (6/8 of top holders)"
+    ],
+    [
+     "amber",
+     "volume 36.6x liquidity, possibly inflated"
+    ]
+   ],
+   "chartAth": {
+    "price": 0.00047363147262173495,
+    "mc": 459558,
+    "t": 1795053600,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1795051832,
+    "mc": 141967
+   },
+   "odds": {
+    "n": 294,
+    "x2": 34,
+    "rug": 56
+   },
+   "signalAt": 1795055501
+  },
+  {
    "symbol": "PolyGTA",
    "name": "PolyGTA",
    "chain": "solana",
@@ -36627,6 +36825,79 @@
   }
  ],
  "journal": [
+  {
+   "mint": "64Uf4fkAWepSjBF8QKWdftHjtgKb2FG6gZsgmx6Fpump",
+   "symbol": "FNDR",
+   "chain": "solana",
+   "t0": 1795055477,
+   "price0": 0.0002439,
+   "mcap0": 236653,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/e228rr6v99ntkhw19dotdpcmrcl8rnnztbvwz2vnkwww",
+   "maxPrice": 0.00044864090026732243,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 0.00015,
+    "pct": -38.5,
+    "maxX": 1.0
+   },
+   "h24": {
+    "price": 8.421e-06,
+    "pct": -96.5,
+    "maxX": 1.84
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 1903,
+    "-1004348482526": 3349
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "75% bot-like top holders",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.3,
+     "bundler": 4.2,
+     "insider": 0.4,
+     "dev": 0.0,
+     "cluster": 0.0
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 459613,
+   "athT": 1795053600,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1795638637,
+    "pctMax": 100,
+    "liq": 3590.9,
+    "liqMax": 40280.49
+   },
+   "last": 8.421e-06,
+   "lastT": 1795142732,
+   "athSrc": "chart",
+   "chartT": 1795074334,
+   "minPrice": 7.632e-06,
+   "lastPct": -96.5,
+   "milestones": {},
+   "lpEvents": {},
+   "maxSrc": "chart"
+  },
   {
    "mint": "7wkPPoNPfrp3qVZCAme7wEXd6XhwP3G6xxrWeu8GTA6",
    "symbol": "PolyGTA",
