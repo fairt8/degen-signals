@@ -43185,6 +43185,77 @@
  ],
  "journal": [
   {
+   "mint": "APa2jK3ZRK9XhuKHGXSFNDohfU5RfZZKajiv26qSvX2X",
+   "symbol": "CATEGIVING",
+   "chain": "solana",
+   "t0": 1795397456,
+   "price0": 2.743e-05,
+   "mcap0": 26168,
+   "score": 40,
+   "devScore": -10,
+   "link": "https://dexscreener.com/solana/855afdyqv9kluvmhasr2smjx5k7vtgza1dxmwp6tr4ra",
+   "maxPrice": 2.743e-05,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 1.067e-05,
+    "pct": -61.1,
+    "maxX": 1.0
+   },
+   "h24": {
+    "price": 4.338e-06,
+    "pct": -84.2,
+    "maxX": 1.0
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 2102,
+    "-1004348482526": 3548
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "78% bot-like top holders",
+     "16 insider wallets (rugcheck graph)",
+     "dev funder linked to top holders",
+     "mint+freeze revoked"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 4.0,
+     "insider": 0.0,
+     "dev": 0.1,
+     "cluster": 0.0
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": null,
+   "athT": null,
+   "lp": {
+    "status": "unknown",
+    "label": "n/a (rugcheck unavailable)",
+    "pct": null,
+    "unlock": null,
+    "t": 1796000439,
+    "pctMax": 100,
+    "liq": 2744.35,
+    "liqMax": 13407.85
+   },
+   "last": 4.338e-06,
+   "lastT": 1795493732,
+   "minPrice": 3.545e-06,
+   "lastPct": -84.2,
+   "milestones": {},
+   "lpEvents": {}
+  },
+  {
    "mint": "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump",
    "symbol": "Wojak",
    "chain": "solana",
