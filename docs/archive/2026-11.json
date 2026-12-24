@@ -3,6 +3,198 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "Mogmas",
+   "name": "Mogmas",
+   "chain": "solana",
+   "mint": "Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump",
+   "dex": "pumpswap",
+   "pair": "CMZYy53PYR6uvSjrDU6HYz6SKgbxFj4FxFF6sfzXmzrY",
+   "mcap": 24558,
+   "liq": 10699.92,
+   "vol": 141429.94,
+   "window": "h1",
+   "buys": 2492,
+   "sells": 18595,
+   "ch5m": 27.81,
+   "ch1h": 71.05,
+   "ageH": 1.09,
+   "description": "Mogmas",
+   "ctoProfile": false,
+   "volLiq": 19.3,
+   "baseScore": 49,
+   "liqPctMc": 43.6,
+   "ch24h": -9.66,
+   "narratives": [],
+   "estFeesSol": 36.04,
+   "priceUsd": 2.683e-05,
+   "socials": [
+    "https://x.com/MogmasSol",
+    "https://www.tiktok.com/@mogmassol"
+   ],
+   "websites": [
+    "https://www.tiktok.com/@mogmassol"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/cmzyy53pyr6uvsjrdu6hyz6skgbxfj4fxff6sfzxmzry",
+    "pumpfun": "https://pump.fun/coin/Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump",
+    "fomo": "https://fomo.family/tokens/solana/Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump",
+    "axiom": "https://axiom.trade/t/Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24Mogmas&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=Mogmas"
+   },
+   "top10Pct": 19.2,
+   "clusterPct": 3.28,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 4,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "GuaKQTo1hRgfZ9H9Jp8X5e7ksvCfNEr31rvohUQokfVC",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/GuaKQTo1hRgfZ9H9Jp8X5e7ksvCfNEr31rvohUQokfVC",
+     "pumpfun": "https://pump.fun/profile/GuaKQTo1hRgfZ9H9Jp8X5e7ksvCfNEr31rvohUQokfVC"
+    },
+    "funder": null,
+    "firstTs": 1795475236,
+    "maxTxDay": 73,
+    "devTxCount": 73,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 36.04,
+    "maxSingleHolderPct": 2.36,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "tall-pink-krill",
+      "size": 4,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     2.4,
+     2.3,
+     2.2,
+     1.9,
+     1.8
+    ],
+    "top5Pct": 10.5,
+    "count": 926,
+    "whalePct": 6.8,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 3.28
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 100,
+    "botN": "8/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 12,
+    "freshN": "1/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 11244,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 4.46,
+    "sniper": 0.0,
+    "bundler": 10.99,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 21.96
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "100% bot-like top holders"
+    ],
+    "warns": [
+     "bundlers 11.0%"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 11.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 4.5
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 39,
+   "scoreCapped": false,
+   "score": 39,
+   "findings": [
+    [
+     "red",
+     "100% bot-like holders (8/8 of top holders)"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1795477532,
+    "mc": 41014
+   },
+   "odds": {
+    "n": 333,
+    "x2": 33,
+    "rug": 56
+   },
+   "signalAt": 1795479404
+  },
+  {
    "symbol": "SOLARSYS",
    "name": "SOLARSYS",
    "chain": "solana",
@@ -44610,6 +44802,85 @@
   }
  ],
  "journal": [
+  {
+   "mint": "Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump",
+   "symbol": "Mogmas",
+   "chain": "solana",
+   "t0": 1795479397,
+   "price0": 2.683e-05,
+   "mcap0": 24558,
+   "score": 39,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/cmzyy53pyr6uvsjrdu6hyz6skgbxfj4fxff6sfzxmzry",
+   "maxPrice": 0.0002472,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 3.54e-05,
+    "pct": 31.9,
+    "maxX": 2.6
+   },
+   "h24": {
+    "price": 0.0001584,
+    "pct": 490.4,
+    "maxX": 9.21
+   },
+   "hit2x": true,
+   "hit5x": true,
+   "msgId": {
+    "1318404489": 2141,
+    "-1004348482526": 3587
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "bundlers 11.0%",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 11.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 4.5
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 107589,
+   "athT": 1795521600,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1796084153,
+    "pctMax": 100,
+    "liq": 21107.85,
+    "liqMax": 32309.52
+   },
+   "last": 0.0001584,
+   "lastT": 1795566632,
+   "minPrice": 2.426e-05,
+   "lastPct": 490.4,
+   "milestones": {
+    "2": 1795493732,
+    "5": 1795557632
+   },
+   "maxSrc": "chart",
+   "chartT": 1795546850,
+   "topMilestone": 5.0,
+   "topMilestoneT": 1795557632,
+   "lpEvents": {},
+   "athSrc": "chart"
+  },
   {
    "mint": "AwfDQhouNUnu8WRTQcATQsn5HLW2aEF4CugZk81xpump",
    "symbol": "SOLARSYS",
