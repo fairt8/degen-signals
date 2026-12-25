@@ -3,6 +3,211 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "WIKI",
+   "name": "Wikipedia Coin",
+   "chain": "solana",
+   "mint": "E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump",
+   "dex": "pumpswap",
+   "pair": "B6UE1U4u8Sf7hMPwkmT4tvxxz1JzVFsKgWEwuFTNRK9t",
+   "mcap": 172687,
+   "liq": 30142.09,
+   "vol": 793623.4,
+   "window": "h1",
+   "buys": 10435,
+   "sells": 7998,
+   "ch5m": 6.95,
+   "ch1h": 276,
+   "ageH": 1.01,
+   "description": "The global open-source encyclopedia.",
+   "ctoProfile": false,
+   "volLiq": 27.7,
+   "baseScore": 67,
+   "liqPctMc": 17.5,
+   "ch24h": 432,
+   "narratives": [],
+   "estFeesSol": 150.66,
+   "priceUsd": 0.0001765,
+   "socials": [
+    "https://x.com/esotericpigeon/status/2125380273084989623?a=gnwqMz4PzmLpET-5Mpo&s=20"
+   ],
+   "websites": [
+    "https://en.wikipedia.org/wiki/Wikimedia_Foundation"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/b6ue1u4u8sf7hmpwkmt4tvxxz1jzvfskgwewuftnrk9t",
+    "pumpfun": "https://pump.fun/coin/E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump",
+    "fomo": "https://fomo.family/tokens/solana/E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump",
+    "axiom": "https://axiom.trade/t/E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24WIKI&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=WIKI"
+   },
+   "top10Pct": 18.18,
+   "clusterPct": 2.03,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 22,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "4KsMFtRxEg6D4waLZf5g4N31wBDbf94si3aHuTS7p6Mi",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/4KsMFtRxEg6D4waLZf5g4N31wBDbf94si3aHuTS7p6Mi",
+     "pumpfun": "https://pump.fun/profile/4KsMFtRxEg6D4waLZf5g4N31wBDbf94si3aHuTS7p6Mi"
+    },
+    "funder": null,
+    "firstTs": 1795565125,
+    "maxTxDay": 594,
+    "devTxCount": 594,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 150.66,
+    "maxSingleHolderPct": 2.88,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "yummy-apricot-fox",
+      "size": 18,
+      "type": "transfer"
+     },
+     {
+      "id": "slow-lemon-zebra",
+      "size": 4,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     2.9,
+     2.9,
+     2.6,
+     2.5,
+     1.9
+    ],
+    "top5Pct": 12.7,
+    "count": 3026,
+    "whalePct": 10.8,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 2.03
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 100,
+    "botN": "7/7",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 43,
+    "freshN": "3/7"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 29450,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 5.41,
+    "sniper": 0.19,
+    "bundler": 13.83,
+    "dev": 0.0,
+    "insider": 0.93,
+    "top10": 20.35
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "100% bot-like top holders"
+    ],
+    "warns": [
+     "22 insider wallets (rugcheck graph)",
+     "bundlers 13.8%"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.2,
+     "bundler": 13.8,
+     "insider": 0.9,
+     "dev": 0.0,
+     "cluster": 5.4
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 57,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "100% bot-like holders (7/7 of top holders)"
+    ],
+    [
+     "amber",
+     "43% fresh wallets (first tx \u22647d before launch) (3/7 of top holders)"
+    ],
+    [
+     "amber",
+     "volume 27.7x liquidity, possibly inflated"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1795566632,
+    "mc": 136190
+   },
+   "odds": {
+    "n": 338,
+    "x2": 33,
+    "rug": 55
+   },
+   "signalAt": 1795569450
+  },
+  {
    "symbol": "CHRISTMAS",
    "name": "Christmas",
    "chain": "solana",
@@ -45651,6 +45856,80 @@
   }
  ],
  "journal": [
+  {
+   "mint": "E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump",
+   "symbol": "WIKI",
+   "chain": "solana",
+   "t0": 1795569444,
+   "price0": 0.0001765,
+   "mcap0": 172687,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/b6ue1u4u8sf7hmpwkmt4tvxxz1jzvfskgwewuftnrk9t",
+   "maxPrice": 0.00023074615423277482,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 4.933e-05,
+    "pct": -72.1,
+    "maxX": 1.31
+   },
+   "h24": {
+    "price": 5.434e-06,
+    "pct": -96.9,
+    "maxX": 1.31
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 2173,
+    "-1004348482526": 3619
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "22 insider wallets (rugcheck graph)",
+     "bundlers 13.8%",
+     "mint+freeze revoked"
+    ],
+    "pct": {
+     "sniper": 0.2,
+     "bundler": 13.8,
+     "insider": 0.9,
+     "dev": 0.0,
+     "cluster": 5.4
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 273755,
+   "athT": 1795567200,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1796173346,
+    "pctMax": 100,
+    "liq": 2968.53,
+    "liqMax": 30142.09
+   },
+   "last": 5.434e-06,
+   "lastT": 1795683632,
+   "maxSrc": "chart",
+   "chartT": 1795618832,
+   "minPrice": 5.434e-06,
+   "lastPct": -96.9,
+   "milestones": {},
+   "lpEvents": {},
+   "athSrc": "chart"
+  },
   {
    "mint": "6jmhyHEy1rDyYHyRkr1rbVVQnckKpMYWh3zoX7zLpump",
    "symbol": "CHRISTMAS",
