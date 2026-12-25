@@ -3,6 +3,206 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "HELIORA",
+   "name": "Heliora",
+   "chain": "solana",
+   "mint": "96qfge1RkUWhSsv8i9V4QZFANGypKEe1u7pzCDGGpump",
+   "dex": "pumpswap",
+   "pair": "5Rtww8dfdViHd8DByqjiZLEMHLLES2iZ7dqw2K1kycB7",
+   "mcap": 81737,
+   "liq": 20023.33,
+   "vol": 566779.54,
+   "window": "h1",
+   "buys": 9005,
+   "sells": 5882,
+   "ch5m": 13.8,
+   "ch1h": 200,
+   "ageH": 0.98,
+   "description": "New chain, same curve, paid in $HELIORA.",
+   "ctoProfile": false,
+   "volLiq": 28.3,
+   "baseScore": 69,
+   "liqPctMc": 24.5,
+   "ch24h": 200,
+   "narratives": [],
+   "estFeesSol": 104.72,
+   "priceUsd": 8.457e-05,
+   "socials": [
+    "https://x.com/heliorachain"
+   ],
+   "websites": [
+    "https://heliorachain.com"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/5rtww8dfdvihd8dbyqjizlemhlles2iz7dqw2k1kycb7",
+    "pumpfun": "https://pump.fun/coin/96qfge1RkUWhSsv8i9V4QZFANGypKEe1u7pzCDGGpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=96qfge1RkUWhSsv8i9V4QZFANGypKEe1u7pzCDGGpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/96qfge1RkUWhSsv8i9V4QZFANGypKEe1u7pzCDGGpump",
+    "fomo": "https://fomo.family/tokens/solana/96qfge1RkUWhSsv8i9V4QZFANGypKEe1u7pzCDGGpump",
+    "axiom": "https://axiom.trade/t/96qfge1RkUWhSsv8i9V4QZFANGypKEe1u7pzCDGGpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=96qfge1RkUWhSsv8i9V4QZFANGypKEe1u7pzCDGGpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24HELIORA&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=HELIORA"
+   },
+   "top10Pct": 12.07,
+   "clusterPct": 1.12,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 8,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "5FbBgUuWSpX5gFkSFEpgFPLG2CQbGouEhK6SQLtE1Zt6",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/5FbBgUuWSpX5gFkSFEpgFPLG2CQbGouEhK6SQLtE1Zt6",
+     "pumpfun": "https://pump.fun/profile/5FbBgUuWSpX5gFkSFEpgFPLG2CQbGouEhK6SQLtE1Zt6"
+    },
+    "funder": "2UPzAimP45QrxJbp5GvxtGYSgdQ1yxYemL6oZrTgMt4s",
+    "firstTs": 1795595105,
+    "maxTxDay": 13,
+    "devTxCount": 13,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 104.72,
+    "maxSingleHolderPct": 2.3,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "silly-gray-iguana",
+      "size": 8,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     2.3,
+     1.7,
+     1.6,
+     1.3,
+     1.1
+    ],
+    "top5Pct": 8.0,
+    "count": 2239,
+    "whalePct": 2.3,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 1.12
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 88,
+    "botN": "7/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 0,
+    "freshN": "0/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 20316,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 0.94,
+    "sniper": 0.29,
+    "bundler": 23.3,
+    "dev": 0.2,
+    "insider": 0.0,
+    "top10": 12.33
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "bundlers 23.3% > 15%",
+     "88% bot-like top holders"
+    ],
+    "warns": [
+     "8 insider wallets (rugcheck graph)"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.3,
+     "bundler": 23.3,
+     "insider": 0.0,
+     "dev": 0.2,
+     "cluster": 0.9
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 59,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "88% bot-like holders (7/8 of top holders)"
+    ],
+    [
+     "amber",
+     "volume 28.3x liquidity, possibly inflated"
+    ],
+    [
+     "amber",
+     "bundlers hold 23.3%"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1795596332,
+    "mc": 128789
+   },
+   "odds": {
+    "n": 341,
+    "x2": 33,
+    "rug": 56
+   },
+   "signalAt": 1795599077
+  },
+  {
    "symbol": "YUMA",
    "name": "yumafi",
    "chain": "solana",
@@ -46233,6 +46433,80 @@
   }
  ],
  "journal": [
+  {
+   "mint": "96qfge1RkUWhSsv8i9V4QZFANGypKEe1u7pzCDGGpump",
+   "symbol": "HELIORA",
+   "chain": "solana",
+   "t0": 1795599060,
+   "price0": 8.457e-05,
+   "mcap0": 81737,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/5rtww8dfdvihd8dbyqjizlemhlles2iz7dqw2k1kycb7",
+   "maxPrice": 0.0001553632833751422,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 1.826e-05,
+    "pct": -78.4,
+    "maxX": 1.84
+   },
+   "h24": {
+    "price": 3.37e-06,
+    "pct": -96.0,
+    "maxX": 1.84
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 2183,
+    "-1004348482526": 3629
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "bundlers 23.3% > 15%",
+     "88% bot-like top holders",
+     "8 insider wallets (rugcheck graph)",
+     "mint+freeze revoked"
+    ],
+    "pct": {
+     "sniper": 0.3,
+     "bundler": 23.3,
+     "insider": 0.0,
+     "dev": 0.2,
+     "cluster": 0.9
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 172971,
+   "athT": 1795596600,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1796202939,
+    "pctMax": 100,
+    "liq": 2573.99,
+    "liqMax": 20023.33
+   },
+   "last": 3.37e-06,
+   "lastT": 1795686332,
+   "chartT": 1795686332,
+   "minPrice": 3.37e-06,
+   "lastPct": -96.0,
+   "milestones": {},
+   "maxSrc": "chart",
+   "athSrc": "chart",
+   "lpEvents": {}
+  },
   {
    "mint": "CkwFsrupdFHzo5kYk8b5W47CVx1v5ymzeu6BBoDjpump",
    "symbol": "YUMA",
