@@ -3,6 +3,197 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "Fullball",
+   "name": "Fullball",
+   "chain": "solana",
+   "mint": "GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump",
+   "dex": "pumpswap",
+   "pair": "8ruT8oNcToUbsJz3zQcNNsm5n9mWN99Lf3ZkGpzkqmV7",
+   "mcap": 85504,
+   "liq": 20401.61,
+   "vol": 179831.42,
+   "window": "h1",
+   "buys": 3325,
+   "sells": 2401,
+   "ch5m": 14.25,
+   "ch1h": 187,
+   "ageH": 0.34,
+   "description": "AIR FIRE WATER EARTH, The ultimate launchpad",
+   "ctoProfile": false,
+   "volLiq": 8.8,
+   "baseScore": 68,
+   "liqPctMc": 23.9,
+   "ch24h": 187,
+   "narratives": [
+    "AI / Agents"
+   ],
+   "estFeesSol": 31.2,
+   "priceUsd": 8.567e-05,
+   "socials": [
+    "https://x.com/Fullballpad/"
+   ],
+   "websites": [
+    "https://fullball.fun/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/8rut8onctoubsjz3zqcnnsm5n9mwn99lf3zkgpzkqmv7",
+    "pumpfun": "https://pump.fun/coin/GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump",
+    "fomo": "https://fomo.family/tokens/solana/GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump",
+    "axiom": "https://axiom.trade/t/GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24Fullball&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=Fullball"
+   },
+   "top10Pct": 19.78,
+   "clusterPct": 0.53,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 4,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "CGU8SAgdVkJG8rqkv3sy6oDGzHncBvyGsmgjfBCu97Ew",
+    "holdPct": 0.11,
+    "sold": false,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/CGU8SAgdVkJG8rqkv3sy6oDGzHncBvyGsmgjfBCu97Ew",
+     "pumpfun": "https://pump.fun/profile/CGU8SAgdVkJG8rqkv3sy6oDGzHncBvyGsmgjfBCu97Ew"
+    },
+    "funder": "6tckHFBpiJ8YgYN8FUskvtvTpXQZ55g5LHeo1kvELoDQ",
+    "firstTs": 1795807217,
+    "maxTxDay": 46,
+    "devTxCount": 46,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 31.2,
+    "maxSingleHolderPct": 3.17,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "wild-red-pheasant",
+      "size": 4,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.2,
+     2.9,
+     2.2,
+     1.9,
+     1.9
+    ],
+    "top5Pct": 12.2,
+    "count": 1312,
+    "whalePct": 8.3,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 0.53
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 100,
+    "botN": "7/7",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 14,
+    "freshN": "1/7"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 20136,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 7.72,
+    "sniper": 0.0,
+    "bundler": 0.0,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 17.51
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "100% bot-like top holders"
+    ],
+    "warns": [],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 7.7
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 58,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "100% bot-like holders (7/7 of top holders)"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1795810587,
+    "mc": 85504
+   },
+   "odds": {
+    "n": 356,
+    "x2": 33,
+    "rug": 56
+   },
+   "signalAt": 1795810603
+  },
+  {
    "symbol": "Split",
    "name": "Split",
    "chain": "solana",
@@ -49281,6 +49472,79 @@
   }
  ],
  "journal": [
+  {
+   "mint": "GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump",
+   "symbol": "Fullball",
+   "chain": "solana",
+   "t0": 1795810587,
+   "price0": 8.567e-05,
+   "mcap0": 85504,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/8rut8onctoubsjz3zqcnnsm5n9mwn99lf3zkgpzkqmv7",
+   "maxPrice": 0.00014071100660450635,
+   "samples": [],
+   "trend": "up",
+   "h1": {
+    "price": 4.981e-05,
+    "pct": -41.9,
+    "maxX": 1.64
+   },
+   "h24": {
+    "price": 2.997e-05,
+    "pct": -65.0,
+    "maxX": 1.64
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 2273,
+    "-1004348482526": 3719
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 0.0,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 7.7
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 104787,
+   "athT": 1795810200,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1796413603,
+    "pctMax": 100,
+    "liq": 3443.74,
+    "liqMax": 25296.75
+   },
+   "last": 2.997e-05,
+   "lastT": 1795897832,
+   "minPrice": 1.704e-05,
+   "lastPct": -65.0,
+   "milestones": {},
+   "maxSrc": "chart",
+   "athSrc": "chart",
+   "chartT": 1795837532,
+   "lpEvents": {}
+  },
   {
    "mint": "HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump",
    "symbol": "Split",
