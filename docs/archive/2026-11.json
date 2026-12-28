@@ -3,6 +3,191 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "FINGART",
+   "name": "FINGART",
+   "chain": "solana",
+   "mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+   "dex": "pumpswap",
+   "pair": "D7yg57fPBWJYzMiJQYe4kMizuoZ8SeSVTbqMMcsxu9Pu",
+   "mcap": 87992,
+   "liq": 20100.22,
+   "vol": 129015.37,
+   "window": "h1",
+   "buys": 3803,
+   "sells": 2295,
+   "ch5m": 36.93,
+   "ch1h": 199,
+   "ageH": 0.59,
+   "description": "Borrow against your NFTs, split a piece into shares and watch every position. One quiet toolkit, no wallet needed.",
+   "ctoProfile": false,
+   "volLiq": 6.4,
+   "baseScore": 76,
+   "liqPctMc": 22.8,
+   "ch24h": 199,
+   "narratives": [],
+   "estFeesSol": 22.58,
+   "priceUsd": 8.807e-05,
+   "socials": [
+    "https://x.com/fingarts"
+   ],
+   "websites": [
+    "https://fingart.xyz/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/d7yg57fpbwjyzmijqye4kmizuoz8sesvtbqmmcsxu9pu",
+    "pumpfun": "https://pump.fun/coin/WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+    "fomo": "https://fomo.family/tokens/solana/WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+    "axiom": "https://axiom.trade/t/WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24FINGART&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=FINGART"
+   },
+   "top10Pct": 11.36,
+   "clusterPct": 0,
+   "clusterSource": "rugcheck_insiders",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 0,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "2KGkXrmc9KKQjSEKeYi9pdwEBLuYrxbyMkVrh2GVsLvm",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/2KGkXrmc9KKQjSEKeYi9pdwEBLuYrxbyMkVrh2GVsLvm",
+     "pumpfun": "https://pump.fun/profile/2KGkXrmc9KKQjSEKeYi9pdwEBLuYrxbyMkVrh2GVsLvm"
+    },
+    "funder": null,
+    "firstTs": 1795772853,
+    "maxTxDay": 13,
+    "devTxCount": 14,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 22.58,
+    "maxSingleHolderPct": 1.38,
+    "freshWallets": 0,
+    "insiderNetworks": []
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 1
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     1.4,
+     1.2,
+     1.2,
+     1.1,
+     1.1
+    ],
+    "top5Pct": 6.0,
+    "count": 2189,
+    "whalePct": 0,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 0
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 50,
+    "botN": "4/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 25,
+    "freshN": "2/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 20405,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 79.52,
+    "sniper": 0.0,
+    "bundler": 11.44,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 9.97
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "clustered 79.5% > 25%"
+    ],
+    "warns": [
+     "bundlers 11.4%"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 11.4,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 79.5
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 66,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "50% bot-like holders (4/8 of top holders)"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1795847432,
+    "mc": 103275
+   },
+   "odds": {
+    "n": 360,
+    "x2": 33,
+    "rug": 56
+   },
+   "signalAt": 1795848400
+  },
+  {
    "symbol": "PRISMEICE",
    "name": "PRISMEICE",
    "chain": "solana",
@@ -50094,6 +50279,84 @@
   }
  ],
  "journal": [
+  {
+   "mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
+   "symbol": "FINGART",
+   "chain": "solana",
+   "t0": 1795848385,
+   "price0": 8.807e-05,
+   "mcap0": 87992,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/d7yg57fpbwjyzmijqye4kmizuoz8sesvtbqmmcsxu9pu",
+   "maxPrice": 0.0002049220139948327,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 9.128e-05,
+    "pct": 3.6,
+    "maxX": 2.33
+   },
+   "h24": {
+    "price": 1.839e-06,
+    "pct": -97.9,
+    "maxX": 2.33
+   },
+   "hit2x": true,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 2300,
+    "-1004348482526": 3746
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "clustered 79.5% > 25%",
+     "bundlers 11.4%",
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 11.4,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 79.5
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 204828,
+   "athT": 1795848600,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1796452239,
+    "pctMax": 100,
+    "liq": 1601.97,
+    "liqMax": 21665.04
+   },
+   "last": 1.839e-06,
+   "lastT": 1795935632,
+   "minPrice": 1.785e-06,
+   "lastPct": -97.9,
+   "milestones": {
+    "2": 1795849232
+   },
+   "maxSrc": "chart",
+   "athSrc": "chart",
+   "chartT": 1795935632,
+   "topMilestone": 2.0,
+   "topMilestoneT": 1795849232,
+   "lpEvents": {}
+  },
   {
    "mint": "8N6WF11pLUUeUu8b1HbnDJHTzyL4bbr8YRdPS6Znpump",
    "symbol": "PRISMEICE",
