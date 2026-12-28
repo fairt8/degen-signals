@@ -3,6 +3,211 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "Midcurve",
+   "name": "Midcurve",
+   "chain": "solana",
+   "mint": "14SsX1H9qge5qE3MeQK87hygFkmHBQnHxJEHgXkspump",
+   "dex": "pumpswap",
+   "pair": "3GHVo2YAD9iacQvePMaekWs3C74AAuhDjWSaSG5NZdQh",
+   "mcap": 49945,
+   "liq": 14793.21,
+   "vol": 64341.41,
+   "window": "h1",
+   "buys": 991,
+   "sells": 850,
+   "ch5m": 3.94,
+   "ch1h": 75.54,
+   "ageH": 0.37,
+   "description": "Billions must midcurve.",
+   "ctoProfile": false,
+   "volLiq": 4.3,
+   "baseScore": 55,
+   "liqPctMc": 29.6,
+   "ch24h": 75.54,
+   "narratives": [],
+   "estFeesSol": 11.17,
+   "priceUsd": 5e-05,
+   "socials": [
+    "https://x.com/MidCurveonSol",
+    "https://t.me/midcurveonsolana"
+   ],
+   "websites": [
+    "https://midcurve.online/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/3ghvo2yad9iacqvepmaekws3c74aauhdjwsasg5nzdqh",
+    "pumpfun": "https://pump.fun/coin/14SsX1H9qge5qE3MeQK87hygFkmHBQnHxJEHgXkspump",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=14SsX1H9qge5qE3MeQK87hygFkmHBQnHxJEHgXkspump&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/14SsX1H9qge5qE3MeQK87hygFkmHBQnHxJEHgXkspump",
+    "fomo": "https://fomo.family/tokens/solana/14SsX1H9qge5qE3MeQK87hygFkmHBQnHxJEHgXkspump",
+    "axiom": "https://axiom.trade/t/14SsX1H9qge5qE3MeQK87hygFkmHBQnHxJEHgXkspump?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=14SsX1H9qge5qE3MeQK87hygFkmHBQnHxJEHgXkspump",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24Midcurve&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=Midcurve"
+   },
+   "top10Pct": 22.77,
+   "clusterPct": 4.64,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 10,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "493AvR7ufWPBUEUBE4vZA7BGzvGPsGUkwB86KEukAY3h",
+    "holdPct": 0.1,
+    "sold": false,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Pump.Fun",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/493AvR7ufWPBUEUBE4vZA7BGzvGPsGUkwB86KEukAY3h",
+     "pumpfun": "https://pump.fun/profile/493AvR7ufWPBUEUBE4vZA7BGzvGPsGUkwB86KEukAY3h"
+    },
+    "funder": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+    "firstTs": 1795715920,
+    "maxTxDay": 29,
+    "devTxCount": 30,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 11.17,
+    "maxSingleHolderPct": 3.62,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "hidden-taupe-zebra",
+      "size": 10,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": true,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.6,
+     3.3,
+     3.2,
+     2.7,
+     2.4
+    ],
+    "top5Pct": 15.2,
+    "count": 674,
+    "whalePct": 17.4,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 4.64
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 75,
+    "botN": "6/8",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 25,
+    "freshN": "2/8"
+   },
+   "lp": {
+    "pct": 100,
+    "market": "pump_fun_amm",
+    "src": "rugcheck",
+    "lockedUsd": null,
+    "unlock": null,
+    "lpUsd": 12845,
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)"
+   },
+   "insightx": {
+    "cluster": 19.44,
+    "sniper": 8.41,
+    "bundler": 23.14,
+    "dev": 0.33,
+    "insider": 0.0,
+    "top10": 25.41
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "bundlers 23.1% > 15%",
+     "sniper+bundler+insider 31.6% > 30%",
+     "75% bot-like top holders"
+    ],
+    "warns": [
+     "10 insider wallets (rugcheck graph)",
+     "snipers 8.4%",
+     "clustered 19.4%"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP burned"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 8.4,
+     "bundler": 23.1,
+     "insider": 0.0,
+     "dev": 0.3,
+     "cluster": 19.4
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 45,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "75% bot-like holders (6/8 of top holders)"
+    ],
+    [
+     "amber",
+     "bundlers hold 23.1%"
+    ]
+   ],
+   "chartAth": {
+    "price": 6.528217158796097e-05,
+    "mc": 65210,
+    "t": 1795829400,
+    "src": "chart"
+   },
+   "firstScan": {
+    "t": 1795825832,
+    "mc": 11007.64
+   },
+   "odds": {
+    "n": 358,
+    "x2": 33,
+    "rug": 56
+   },
+   "signalAt": 1795830375
+  },
+  {
    "symbol": "MoonBoy",
    "name": "MoonBoy",
    "chain": "solana",
@@ -49696,6 +49901,84 @@
   }
  ],
  "journal": [
+  {
+   "mint": "14SsX1H9qge5qE3MeQK87hygFkmHBQnHxJEHgXkspump",
+   "symbol": "Midcurve",
+   "chain": "solana",
+   "t0": 1795830367,
+   "price0": 5e-05,
+   "mcap0": 49945,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/3ghvo2yad9iacqvepmaekws3c74aauhdjwsasg5nzdqh",
+   "maxPrice": 0.00013448324496086476,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 7.2e-05,
+    "pct": 44.0,
+    "maxX": 2.69
+   },
+   "h24": {
+    "price": 2.63e-05,
+    "pct": -47.4,
+    "maxX": 2.69
+   },
+   "hit2x": true,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 2288,
+    "-1004348482526": 3734
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "bundlers 23.1% > 15%",
+     "sniper+bundler+insider 31.6% > 30%",
+     "75% bot-like top holders",
+     "10 insider wallets (rugcheck graph)"
+    ],
+    "pct": {
+     "sniper": 8.4,
+     "bundler": 23.1,
+     "insider": 0.0,
+     "dev": 0.3,
+     "cluster": 19.4
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 134379,
+   "athT": 1795832700,
+   "lp": {
+    "status": "burned",
+    "label": "\ud83d\udd25 Burned 100% (PumpSwap migration burns LP)",
+    "pct": 100,
+    "unlock": null,
+    "t": 1796434239,
+    "pctMax": 100,
+    "liq": 2618.04,
+    "liqMax": 22446.47
+   },
+   "last": 2.63e-05,
+   "lastT": 1795917632,
+   "athSrc": "chart",
+   "chartT": 1795904132,
+   "minPrice": 1.296e-05,
+   "lastPct": -47.4,
+   "milestones": {
+    "2": 1795833073
+   },
+   "lpEvents": {},
+   "maxSrc": "chart",
+   "topMilestone": 2.0,
+   "topMilestoneT": 1795833073
+  },
   {
    "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
    "symbol": "MoonBoy",
