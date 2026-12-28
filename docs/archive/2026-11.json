@@ -3,6 +3,202 @@
  "note": "Archived Degen signals (older than 30 days). Not financial advice.",
  "tokens": [
   {
+   "symbol": "COMM",
+   "name": "Commodities",
+   "chain": "solana",
+   "mint": "8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+   "dex": "raydium",
+   "pair": "D68Dez4Zyi5agvSiTfgEX6jsBpkMVScTSp63ULUixJ5y",
+   "mcap": 53362,
+   "liq": 16588.68,
+   "vol": 128223.45,
+   "window": "h1",
+   "buys": 2004,
+   "sells": 1227,
+   "ch5m": 6.53,
+   "ch1h": 82.61,
+   "ageH": 0.53,
+   "description": "Launch coins on Raydium LaunchLab, each paired to a real commodity. 1% of every trade fills its reserve.",
+   "ctoProfile": false,
+   "volLiq": 7.7,
+   "baseScore": 67,
+   "liqPctMc": 31.1,
+   "ch24h": 82.61,
+   "narratives": [],
+   "estFeesSol": 22.61,
+   "priceUsd": 5.336e-05,
+   "socials": [
+    "https://x.com/commoditiesvc"
+   ],
+   "websites": [
+    "https://commodities.ventures/"
+   ],
+   "cheapPass": true,
+   "links": {
+    "dexscreener": "https://dexscreener.com/solana/d68dez4zyi5agvsitfgex6jsbpkmvsctsp63uluixj5y",
+    "pumpfun": "https://pump.fun/coin/8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+    "bubblemaps": "https://v2.bubblemaps.io/map?address=8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e&chain=solana",
+    "insightx": "https://app.insightx.network/bubblemaps/solana/8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+    "fomo": "https://fomo.family/tokens/solana/8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+    "axiom": "https://axiom.trade/t/8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e?chain=sol",
+    "bullx": "https://neo.bullx.io/terminal?chainId=1399811149&address=8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+    "shuriken": "https://t.me/shuriken_trade_bot",
+    "x_search": "https://x.com/search?q=%24COMM&f=live",
+    "tiktok": "https://www.tiktok.com/search?q=COMM"
+   },
+   "top10Pct": 18.94,
+   "clusterPct": 0.27,
+   "clusterSource": "rugcheck_insider_networks",
+   "clusters": [],
+   "rugcheck": {
+    "mintAuth": null,
+    "freezeAuth": null,
+    "rugged": false,
+    "score": 1,
+    "transferFeePct": 0,
+    "graphInsiders": 4,
+    "danger": []
+   },
+   "dev": {
+    "wallet": "4aaB432CugkvFrAKgxtkNpUkPoThhiCh9uyR3XHuj7ew",
+    "holdPct": 0.0,
+    "sold": true,
+    "priorTokens": 0,
+    "priorMigrated": 0,
+    "priorDead": 0,
+    "bestPriorMcap": null,
+    "rugHistory": false,
+    "launchpad": "Raydium",
+    "riskNames": [],
+    "links": {
+     "solscan": "https://solscan.io/account/4aaB432CugkvFrAKgxtkNpUkPoThhiCh9uyR3XHuj7ew",
+     "pumpfun": "https://pump.fun/profile/4aaB432CugkvFrAKgxtkNpUkPoThhiCh9uyR3XHuj7ew"
+    },
+    "funder": "2UPzAimP45QrxJbp5GvxtGYSgdQ1yxYemL6oZrTgMt4s",
+    "firstTs": 1795851931,
+    "maxTxDay": 30,
+    "devTxCount": 30,
+    "funderSharedWithTopHolders": false
+   },
+   "devScore": 0,
+   "devNotes": [],
+   "extras": {
+    "estFeesSol": 22.61,
+    "maxSingleHolderPct": 2.98,
+    "freshWallets": 0,
+    "insiderNetworks": [
+     {
+      "id": "tired-onyx-lizard",
+      "size": 4,
+      "type": "transfer"
+     }
+    ]
+   },
+   "orders": {
+    "dexPaid": false,
+    "ctoOrder": false,
+    "boosts": 0
+   },
+   "cto": false,
+   "holders": {
+    "top5": [
+     3.0,
+     2.3,
+     2.2,
+     1.9,
+     1.8
+    ],
+    "top5Pct": 11.3,
+    "count": 786,
+    "whalePct": 7.5,
+    "insiderPct": 0,
+    "freshWallets": 0,
+    "clusterPct": 0.27
+   },
+   "behaviour": {
+    "sampled": 10,
+    "source": "rpc",
+    "botPct": 100,
+    "botN": "6/6",
+    "flipperPct": null,
+    "flipperN": "0/0",
+    "freshPct": 33,
+    "freshN": "2/6"
+   },
+   "lp": {
+    "pct": 99.9,
+    "market": "raydium_cpmm",
+    "src": "rugcheck",
+    "lockedUsd": 16005,
+    "unlock": null,
+    "lpUsd": 16005,
+    "status": "locked",
+    "lockPct": 97.2,
+    "label": "\ud83d\udd12 Locked 99.9%"
+   },
+   "insightx": {
+    "cluster": 9.33,
+    "sniper": 0.0,
+    "bundler": 11.78,
+    "dev": 0.0,
+    "insider": 0.0,
+    "top10": 17.55
+   },
+   "safety": {
+    "status": "FAIL",
+    "pass": false,
+    "fails": [
+     "100% bot-like top holders"
+    ],
+    "warns": [
+     "bundlers 11.8%"
+    ],
+    "oks": [
+     "mint+freeze revoked",
+     "LP locked"
+    ],
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 11.8,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 9.3
+    },
+    "scoreAdj": -10
+   },
+   "gmgnScore": -10,
+   "scoreUncapped": 57,
+   "scoreCapped": true,
+   "score": 40,
+   "findings": [
+    [
+     "red",
+     "100% bot-like holders (6/6 of top holders)"
+    ],
+    [
+     "amber",
+     "33% fresh wallets (first tx \u22647d before launch) (2/6 of top holders)"
+    ]
+   ],
+   "chartAth": null,
+   "firstScan": {
+    "t": 1795854632,
+    "mc": 31072
+   },
+   "odds": {
+    "n": 361,
+    "x2": 33,
+    "rug": 56
+   },
+   "signalAt": 1795856498
+  },
+  {
    "symbol": "FINGART",
    "name": "FINGART",
    "chain": "solana",
@@ -50279,6 +50475,80 @@
   }
  ],
  "journal": [
+  {
+   "mint": "8i2ssMZBaS3HShu5hoDEV4tVLf5RGXeNJnK3LNTHTH9e",
+   "symbol": "COMM",
+   "chain": "solana",
+   "t0": 1795856487,
+   "price0": 5.336e-05,
+   "mcap0": 53362,
+   "score": 40,
+   "devScore": 0,
+   "link": "https://dexscreener.com/solana/d68dez4zyi5agvsitfgex6jsbpkmvsctsp63uluixj5y",
+   "maxPrice": 7.312830591593638e-05,
+   "samples": [],
+   "trend": "fading",
+   "h1": {
+    "price": 3.051e-05,
+    "pct": -42.8,
+    "maxX": 1.37
+   },
+   "h24": {
+    "price": 3.775e-06,
+    "pct": -92.9,
+    "maxX": 1.37
+   },
+   "hit2x": false,
+   "hit5x": false,
+   "msgId": {
+    "1318404489": 2306,
+    "-1004348482526": 3752
+   },
+   "gmgn": null,
+   "safety": {
+    "status": "FAIL",
+    "reasons": [
+     "100% bot-like top holders",
+     "bundlers 11.8%",
+     "mint+freeze revoked",
+     "LP locked"
+    ],
+    "pct": {
+     "sniper": 0.0,
+     "bundler": 11.8,
+     "insider": 0.0,
+     "dev": 0.0,
+     "cluster": 9.3
+    },
+    "sources": [
+     "rugcheck",
+     "LP",
+     "RPC dev",
+     "InsightX"
+    ]
+   },
+   "athMc": 82870,
+   "athT": 1795855500,
+   "lp": {
+    "status": "locked",
+    "label": "\ud83d\udd12 Locked 100%",
+    "pct": 100,
+    "unlock": null,
+    "t": 1796460354,
+    "pctMax": 100,
+    "liq": 2402.21,
+    "liqMax": 16588.68
+   },
+   "last": 3.775e-06,
+   "lastT": 1795943732,
+   "minPrice": 2.728e-06,
+   "lastPct": -92.9,
+   "milestones": {},
+   "maxSrc": "chart",
+   "athSrc": "chart",
+   "chartT": 1795943732,
+   "lpEvents": {}
+  },
   {
    "mint": "WZVWLfThgm14NN8HRDoyiEeXVvdUDMzGMHUS3VLpump",
    "symbol": "FINGART",
